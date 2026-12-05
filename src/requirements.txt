@@ -1,0 +1,17 @@
+# BarcodeID — web app runtime dependencies
+# streamlit is pinned to the release in requirements.lock: the interface is checked on exactly that release.
+# pandas and numpy keep ranges: floors match the minimum supported; upper caps avoid surprise major bumps.
+#
+# The pinned release must not go below 1.49: the app calls width="stretch", and 1.49.0 is the
+# first release where st.dataframe/st.data_editor accept it. Through 1.48.1
+# width is `int | None`, so the string reaches `proto.width = width` and raises
+# TypeError: 'str' object cannot be interpreted as an integer. The previous API
+# (use_container_width) is deprecated and warns on every render, so requiring
+# 1.49 or later is the trade. Guarded by
+# tests/test_bugfixes.py::test_app_uses_width_api_not_use_container_width.
+#
+# The pinned streamlit requires Python >=3.10, so the web interface needs Python 3.10 or later;
+# the command line alone (numpy only) runs on Python 3.9 or later.
+streamlit==1.65.0
+pandas>=2.0,<4.0
+numpy>=1.24,<3.0

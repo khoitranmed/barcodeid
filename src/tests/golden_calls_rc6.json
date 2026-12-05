@@ -1,0 +1,162 @@
+{
+  "aspergillus_type_balanced": {
+    "primary_level": "species",
+    "primary_name": "Aspergillus_niger",
+    "primary_reason": "HIGH_CONFIDENCE_SPECIES",
+    "primary_confidence": 95.0,
+    "pivot_genus": "Aspergillus",
+    "nearest": "Aspergillus_niger",
+    "nearest_ref": "NR_111348.1",
+    "nearest_k2p": 0.0
+  },
+  "candida_parapsilosis_type": {
+    "primary_level": "species",
+    "primary_name": "Candida_parapsilosis",
+    "primary_reason": "HIGH_CONFIDENCE_SPECIES",
+    "primary_confidence": 95.0,
+    "pivot_genus": "Candida",
+    "nearest": "Candida_parapsilosis",
+    "nearest_ref": "FJ872016.1",
+    "nearest_k2p": 0.0
+  },
+  "saccharomyces_kudriavzevii_type": {
+    "primary_level": "species",
+    "primary_name": "Saccharomyces_kudriavzevii",
+    "primary_reason": "HIGH_CONFIDENCE_SPECIES",
+    "primary_confidence": 95.0,
+    "pivot_genus": "Saccharomyces",
+    "nearest": "Saccharomyces_kudriavzevii",
+    "nearest_ref": "NR_111355.1",
+    "nearest_k2p": 0.0
+  },
+  "trichosporon_type_fast": {
+    "primary_level": "species",
+    "primary_name": "Trichosporon_ovoides",
+    "primary_reason": "HIGH_CONFIDENCE_SPECIES",
+    "primary_confidence": 95.0,
+    "pivot_genus": "Trichosporon",
+    "nearest": "Trichosporon_ovoides",
+    "nearest_ref": "NR_073254.1",
+    "nearest_k2p": 0.0
+  },
+  "aspergillus_type_thorough": {
+    "primary_level": "species",
+    "primary_name": "Aspergillus_niger",
+    "primary_reason": "HIGH_CONFIDENCE_SPECIES",
+    "primary_confidence": 95.0,
+    "pivot_genus": "Aspergillus",
+    "nearest": "Aspergillus_niger",
+    "nearest_ref": "NR_111348.1",
+    "nearest_k2p": 0.0
+  },
+  "candida_parapsilosis_reverse_strand": {
+    "primary_level": "species",
+    "primary_name": "Candida_parapsilosis",
+    "primary_reason": "HIGH_CONFIDENCE_SPECIES",
+    "primary_confidence": 95.0,
+    "pivot_genus": "Candida",
+    "nearest": "Candida_parapsilosis",
+    "nearest_ref": "FJ872016.1",
+    "nearest_k2p": 0.0
+  },
+  "candida_parapsilosis_mut_2pct": {
+    "primary_level": "species",
+    "primary_name": "Candida_parapsilosis",
+    "primary_reason": "HIGH_CONFIDENCE_SPECIES",
+    "primary_confidence": 95.0,
+    "pivot_genus": "Candida",
+    "nearest": "Candida_parapsilosis",
+    "nearest_ref": "FJ872016.1",
+    "nearest_k2p": 0.018851
+  },
+  "candida_parapsilosis_mut_8pct": {
+    "primary_level": "unknown",
+    "primary_name": null,
+    "primary_reason": "ABSTAIN_LOW_CALIBRATED_CONFIDENCE",
+    "primary_confidence": 0.0,
+    "pivot_genus": "Candida",
+    "nearest": "Candida_parapsilosis",
+    "nearest_ref": "FJ872016.1",
+    "nearest_k2p": 0.083584
+  },
+  "candida_parapsilosis_mut_8pct_reverse": {
+    "primary_level": "unknown",
+    "primary_name": null,
+    "primary_reason": "ABSTAIN_LOW_CALIBRATED_CONFIDENCE",
+    "primary_confidence": 0.0,
+    "pivot_genus": "Candida",
+    "nearest": "Candida_parapsilosis",
+    "nearest_ref": "FJ872016.1",
+    "nearest_k2p": 0.083584
+  },
+  "aspergillus_mut_15pct": {
+    "primary_level": "unknown",
+    "primary_name": null,
+    "primary_reason": "ALL_LEVELS_FAILED",
+    "primary_confidence": 0.0,
+    "pivot_genus": "Aspergillus",
+    "nearest": "Aspergillus_niger",
+    "nearest_ref": "NR_111348.1",
+    "nearest_k2p": 0.166596
+  },
+  "aspergillus_costiformis_cryptic_genus": {
+    "primary_level": "complex",
+    "primary_name": "Aspergillus_chevalieri_cpx",
+    "primary_reason": "CRYPTIC_SPECIES_COMPLEX",
+    "primary_confidence": 88.0,
+    "pivot_genus": "Aspergillus",
+    "nearest": "Aspergillus_costiformis",
+    "nearest_ref": "NR_135434.1",
+    "nearest_k2p": 0.0
+  },
+  "trichophyton_benhamiae_type_d20": {
+    "primary_level": "complex",
+    "primary_name": "Trichophyton_benhamiae_cpx",
+    "primary_reason": "CRYPTIC_SPECIES_COMPLEX",
+    "primary_confidence": 88.0,
+    "pivot_genus": "Trichophyton",
+    "nearest": "Trichophyton_benhamiae",
+    "nearest_ref": "NR_103705.1",
+    "nearest_k2p": 0.0
+  },
+  "trichophyton_concentricum_type_d20": {
+    "primary_level": "complex",
+    "primary_name": "Trichophyton_benhamiae_cpx",
+    "primary_reason": "CRYPTIC_SPECIES_COMPLEX",
+    "primary_confidence": 88.0,
+    "pivot_genus": "Trichophyton",
+    "nearest": "Trichophyton_concentricum",
+    "nearest_ref": "NR_144903.1",
+    "nearest_k2p": 0.0
+  },
+  "trichophyton_mentagrophytes_type_d20": {
+    "primary_level": "complex",
+    "primary_name": "Trichophyton_mentagrophytes_cpx",
+    "primary_reason": "CRYPTIC_SPECIES_COMPLEX",
+    "primary_confidence": 88.0,
+    "pivot_genus": "Trichophyton",
+    "nearest": "Trichophyton_mentagrophytes",
+    "nearest_ref": "OM283542.1",
+    "nearest_k2p": 0.0
+  },
+  "talaromyces_marneffei_type_d20": {
+    "primary_level": "species",
+    "primary_name": "Talaromyces_marneffei",
+    "primary_reason": "HIGH_CONFIDENCE_SPECIES",
+    "primary_confidence": 95.0,
+    "pivot_genus": "Talaromyces",
+    "nearest": "Talaromyces_marneffei",
+    "nearest_ref": "NR_103671.2",
+    "nearest_k2p": 0.0
+  },
+  "synthetic_ood": {
+    "primary_level": "unknown",
+    "primary_name": null,
+    "primary_reason": "ALL_LEVELS_FAILED",
+    "primary_confidence": 0.0,
+    "pivot_genus": "Scedosporium",
+    "nearest": "Scedosporium_dehoogii",
+    "nearest_ref": "NR_131269.1",
+    "nearest_k2p": 1.199546
+  }
+}

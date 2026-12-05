@@ -1,0 +1,47 @@
+# Keep the image small — exclude local cruft, archives, and dev-only files.
+.git
+.gitignore
+.venv
+__pycache__/
+**/__pycache__/
+*.pyc
+*.pyo
+
+# Large archives / build artifacts not needed at runtime
+*.zip
+*.rar
+dist/
+docs/
+tests/
+tests_provenance/
+requirements-provenance.txt
+
+# Legacy v1 engine — must NEVER reach a production image.
+# barcodeid_engine.py is the engine of record. v1 exposes the same function names with
+# the same signatures, so if it is importable it can run a whole identification
+# without erroring while quietly using different science: a linear gap=-2
+# aligner (collapses C. metapsilosis vs C. orthopsilosis to K2P~0), a 0.10 genus
+# rejection ceiling, no orientation probe, no calibration, no abstain gate.
+# app.py now refuses to start rather than fall back; keeping the file out of the
+# build context removes the fallback target as well. Do not un-ignore.
+barcodeid.py
+
+# build-database reports (written next to the reference, read by nothing)
+data/*_database_summary.json
+data/*_quality_report.txt
+
+# Runtime-generated (created inside the container at runtime)
+workspace/
+result/
+temp/
+ALL_IDENTIFICATION_RESULTS.csv
+
+# Editor / OS noise
+.DS_Store
+Thumbs.db
+
+# Local backups
+backup/
+
+# the earlier reporting map (removed; --legacy-v1-paths fails closed without it)
+data/reporting_map.csv

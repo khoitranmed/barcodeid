@@ -1,0 +1,291 @@
+identity_binomial_mycobank,mycobank_current_of_classical,classical_name,alternative_names,recommended_name_dehoog2023,complex_note,display_name,db_status,identity_mycobank_name
+,Acremonium egyptiacum,Acremonium egyptiacum,Acremonium sclerotigenum,Acremonium egyptiacum,,Acremonium egyptiacum,NOT_IN_DB_OR_PLAN,
+Sarocladium_kiliense,Sarocladium kiliense,Acremonium kiliense,Cephalosporium kiliense; Sarocladium kiliense,Sarocladium kiliense,,Sarocladium kiliense (Acremonium kiliense),IN_DB,Sarocladium kiliense
+Xenoacremonium_recifei,Xenoacremonium recifei,Acremonium recifei,Xenoacremonium recifei,Acremonium recifei,,Acremonium recifei (Xenoacremonium recifei),IN_DB,Xenoacremonium recifei
+Sarocladium_strictum,Sarocladium strictum,Acremonium strictum,Cephalosporium acremonium; Sarocladium strictum,Sarocladium strictum,,Sarocladium strictum (Acremonium strictum),IN_DB,Sarocladium strictum
+,Acrophialophora fusispora,Acrophialophora fusispora,Paecilomyces fusisporus,Acrophialophora fusispora,,Acrophialophora fusispora,NOT_IN_DB_OR_PLAN,
+,Acrophialophora levis,Acrophialophora levis,,Acrophialophora levis,,Acrophialophora levis,NOT_IN_DB_OR_PLAN,
+,Actinomucor elegans,Actinomucor elegans,Mucor elegans; Rhizopus elegans,Actinomucor elegans,,Actinomucor elegans,NOT_IN_DB_OR_PLAN,
+Alternaria_alternata,Alternaria alternata,Alternaria alternata,,Alternaria alternata,,Alternaria alternata,IN_DB,Alternaria alternata
+Alternaria_infectoria,Alternaria infectoria,Alternaria infectoria,,Alternaria infectoria,,Alternaria infectoria,IN_DB,Alternaria infectoria
+Alternaria_alternata,Alternaria alternata,Alternaria tenuissima,Helminthosporium tenuissimum,Alternaria tenuissima,,Alternaria tenuissima (Alternaria alternata),IN_DB,Alternaria alternata
+Aphanoascus_keratinophilus,Aphanoascus keratinophilus,Aphanoascus keratinophilus,Chrysosporium keratinophilum,Aphanoascus keratinophilus,,Aphanoascus keratinophilus,IN_DB,Aphanoascus keratinophilus
+Apophysomyces_elegans,Apophysomyces elegans,Apophysomyces elegans,,Apophysomyces elegans,,Apophysomyces elegans,IN_DB,Apophysomyces elegans
+,Apophysomyces trapeziformis,Apophysomyces trapeziformis,,Apophysomyces trapeziformis,,Apophysomyces trapeziformis,NOT_IN_DB_OR_PLAN,
+Apophysomyces_variabilis,Apophysomyces variabilis,Apophysomyces variabilis,,Apophysomyces variabilis,,Apophysomyces variabilis,IN_DB,Apophysomyces variabilis
+,Apiospora arundinis,Arthrinium arundinis,Apiospora arundinis,Arthrinium arundinis,,Arthrinium arundinis,NOT_IN_DB_OR_PLAN,
+Arthrographis_kalrae,Arthrographis kalrae,Arthrographis kalrae,Oidiodendron kalrae,Arthrographis kalrae,,Arthrographis kalrae,IN_DB,Arthrographis kalrae
+Aspergillus_calidoustus,Aspergillus calidoustus,Aspergillus calidoustus,,Aspergillus calidoustus,,Aspergillus calidoustus,IN_DB,Aspergillus calidoustus
+Aspergillus_flavus,Aspergillus flavus,Aspergillus flavus,Aspergillus oryzae,Aspergillus flavus,,Aspergillus flavus,IN_DB,Aspergillus flavus
+Aspergillus_fischeri,Aspergillus fischeri,Aspergillus fischeri,Aspergillus fischerianus; Neosartorya fischeri,Aspergillus fischeri,A. fumigatus series (species complex),Aspergillus fischeri,IN_PLAN,Aspergillus fischeri
+Aspergillus_fumigatus,Aspergillus fumigatus,Aspergillus fumigatus,,Aspergillus fumigatus,,Aspergillus fumigatus,IN_DB,Aspergillus fumigatus
+,Aspergillus glaucus,Aspergillus glaucus,Eurotium herbariorum,Aspergillus glaucus,,Aspergillus glaucus,NOT_IN_DB_OR_PLAN,
+Aspergillus_lentulus,Aspergillus lentulus,Aspergillus lentulus,,Aspergillus lentulus,,Aspergillus lentulus,IN_DB,Aspergillus lentulus
+Aspergillus_nidulans,Aspergillus nidulans,Aspergillus nidulans,Emericella nidulans,Aspergillus nidulans,,Aspergillus nidulans,IN_DB,Aspergillus nidulans
+Aspergillus_niger,Aspergillus niger,Aspergillus niger,,Aspergillus niger,,Aspergillus niger,IN_DB,Aspergillus niger
+Aspergillus_sclerotiorum,Aspergillus sclerotiorum,Aspergillus sclerotiorum,,Aspergillus sclerotiorum,,Aspergillus sclerotiorum,IN_DB,Aspergillus sclerotiorum
+Aspergillus_sydowii,Aspergillus sydowii,Aspergillus sydowii,,Aspergillus sydowii,,Aspergillus sydowii,IN_DB,Aspergillus sydowii
+Aspergillus_terreus,Aspergillus terreus,Aspergillus terreus,,Aspergillus terreus,,Aspergillus terreus,IN_DB,Aspergillus terreus
+Aspergillus_thermomutatus,Aspergillus thermomutatus,Aspergillus thermomutatus,Aspergillus fischeri var. thermomutatus; Neosartorya pseudofischeri,Aspergillus thermomutatus,,Aspergillus thermomutatus,IN_PLAN,Aspergillus thermomutatus
+Aspergillus_tubingensis,Aspergillus tubingensis,Aspergillus tubingensis,,Aspergillus tubingensis,A. niger series (species complex),Aspergillus tubingensis,IN_DB,Aspergillus tubingensis
+Aspergillus_udagawae,Aspergillus udagawae,Aspergillus udagawae,Neosartorya udagawae,Aspergillus udagawae,,Aspergillus udagawae,IN_DB,Aspergillus udagawae
+Aspergillus_unguis,Aspergillus unguis,Aspergillus unguis,Emericella unguis,Aspergillus unguis,,Aspergillus unguis,IN_DB,Aspergillus unguis
+Aspergillus_ustus,Aspergillus ustus,Aspergillus ustus,,Aspergillus ustus,,Aspergillus ustus,IN_DB,Aspergillus ustus
+Aspergillus_versicolor,Aspergillus versicolor,Aspergillus versicolor,,Aspergillus versicolor,,Aspergillus versicolor,IN_DB,Aspergillus versicolor
+,Aureobasidium melanogenum,Aureobasidium melanogenum,Aureobasidium pullulans var. melanogenum,Aureobasidium melanogenum,,Aureobasidium melanogenum,NOT_IN_DB_OR_PLAN,
+Aureobasidium_pullulans,Aureobasidium pullulans,Aureobasidium pullulans,,Aureobasidium pullulans,,Aureobasidium pullulans,IN_DB,Aureobasidium pullulans
+Basidiobolus_ranarum,Basidiobolus ranarum,Basidiobolus ranarum,,Basidiobolus ranarum,,Basidiobolus ranarum,IN_DB,Basidiobolus ranarum
+Beauveria_bassiana,Beauveria bassiana,Beauveria bassiana,,Beauveria bassiana,,Beauveria bassiana,IN_DB,Beauveria bassiana
+Curvularia_australiensis,Curvularia australiensis,Bipolaris australiensis,Curvularia australiensis,Bipolaris australiensis,,Bipolaris australiensis (Curvularia australiensis),IN_DB,Curvularia australiensis
+Curvularia_hawaiiensis,Curvularia hawaiiensis,Bipolaris hawaiiensis,Cochliobolus hawaiiensis; Curvularia hawaiiensis,Bipolaris hawaiiensis,,Bipolaris hawaiiensis (Curvularia hawaiiensis),IN_DB,Curvularia hawaiiensis
+Curvularia_spicifera,Curvularia spicifera,Bipolaris spicifera,Drechslera spicifera; Cochliobolus spicifer; Curvularia spicifera,Bipolaris spicifera,,Bipolaris spicifera (Curvularia spicifera),IN_DB,Curvularia spicifera
+Blastomyces_dermatitidis,Blastomyces dermatitidis,Blastomyces dermatitidis,Ajellomyces dermatitidis,Blastomyces dermatitidis,,Blastomyces dermatitidis,IN_DB,Blastomyces dermatitidis
+Blastomyces_gilchristii,Blastomyces gilchristii,Blastomyces gilchristii,,Blastomyces gilchristii,B. dermatitidis complex,Blastomyces gilchristii,IN_PLAN,Blastomyces gilchristii
+Candida_albicans,Candida albicans,Candida albicans,,Candida albicans,,Candida albicans,IN_DB,Candida albicans
+Candidozyma_auris,Candidozyma auris,Candida auris,,Candida auris,,Candida auris (Candidozyma auris),IN_DB,Candidozyma auris
+Nakaseomyces_bracarensis,Nakaseomyces bracarensis,Candida bracarensis,Nakaseomyces bracarensis,Candida bracarensis or Nakaseomyces bracarensis,C. glabrata complex,Candida bracarensis (Nakaseomyces bracarensis),IN_DB,Nakaseomyces bracarensis
+Candida_dubliniensis,Candida dubliniensis,Candida dubliniensis,,Candida dubliniensis,,Candida dubliniensis,IN_DB,Candida dubliniensis
+Candidozyma_duobushaemuli,,Candida duobushaemulonis,Candida duobushaemuloni; Candida duobushaemuli,Candida duobushaemuli,C. haemuli complex,Candida duobushaemuli (Candida duobushaemulonis; Candidozyma duobushaemuli),IN_DB,
+Cyberlindnera_fabianii,Cyberlindnera fabianii,Candida fabianii,Hansenula fabianii; Pichia fabianii; Lindnera fabianii; Cyberlindnera fabianii,Candida fabianii or Cyberlindnera fabianii,,Candida fabianii (Cyberlindnera fabianii),IN_PLAN,Cyberlindnera fabianii
+Debaryomyces_hansenii,Debaryomyces hansenii,Candida famata,Debaryomyces hansenii,Candida famata or Debaryomyces hansenii,,Candida famata (Debaryomyces hansenii),IN_DB,Debaryomyces hansenii
+Meyerozyma_caribbica,Candida fermentati,Candida fermentati,Torula fermentati; Pichia caribbica; Meyerozyma caribbica,Candida fermentati,C. guilliermondii complex,Candida fermentati (Meyerozyma caribbica),IN_DB,Candida fermentati
+Nakaseomyces_glabratus,Nakaseomyces glabratus,Candida glabrata,Torulopsis glabrata; Nakaseomyces glabratus,Candida glabrata or Nakaseomyces glabratus,,Candida glabrata (Nakaseomyces glabratus),IN_DB,Nakaseomyces glabratus
+Meyerozyma_guilliermondii,Meyerozyma guilliermondii,Candida guilliermondii,Pichia guilliermondii; Meyerozyma guilliermondii,Candida guilliermondii or Meyerozyma guilliermondii,,Candida guilliermondii (Meyerozyma guilliermondii),IN_DB,Meyerozyma guilliermondii
+Kodamaea_ohmeri,Kodamaea ohmeri,Candida guilliermondii var. membranifaciens,Pichia ohmeri; Yamadazyma ohmeri; Kodamaea ohmeri,Kodamaea ohmeri,,Kodamaea ohmeri (Candida guilliermondii var. membranifaciens),IN_DB,Kodamaea ohmeri
+Candidozyma_haemuli,,Candida haemulonis,Torulopsis haemulonis; Candida haemuloni; Candida haemuli,Candida haemuli,C. haemuli complex,Candida haemuli (Candida haemulonis; Candidozyma haemuli),IN_DB,
+Pichia_inconspicua,Pichia inconspicua,Candida inconspicua,Torulopsis inconspicua; Pichia cactophila,Candida inconspicua,,Candida inconspicua (Pichia inconspicua),IN_DB,Pichia inconspicua
+Kluyveromyces_marxianus,Kluyveromyces marxianus,Candida kefyr,Candida pseudotropicalis; Kluyveromyces marxianus,Candida kefyr or Kluyveromyces marxianus,,Candida kefyr (Kluyveromyces marxianus),IN_DB,Kluyveromyces marxianus
+Pichia_kudriavzevii,Pichia kudriavzevii,Candida krusei,Issatchenkia orientalis; Pichia kudriavzevii,Candida krusei or Pichia kudriavzevii,,Candida krusei (Pichia kudriavzevii),IN_DB,Pichia kudriavzevii
+Pichia_fermentans,Pichia fermentans,Candida lambica,Pichia fermentans,Candida lambica or Pichia fermentans,,Candida lambica (Pichia fermentans),IN_DB,Pichia fermentans
+Yarrowia_lipolytica,Yarrowia lipolytica,Candida lipolytica,Yarrowia lipolytica,Candida lipolytica or Yarrowia lipolytica,,Candida lipolytica (Yarrowia lipolytica),IN_DB,Yarrowia lipolytica
+Clavispora_lusitaniae,Clavispora lusitaniae,Candida lusitaniae,Clavispora lusitaniae,Candida lusitaniae or Clavispora lusitaniae,,Candida lusitaniae (Clavispora lusitaniae),IN_DB,Clavispora lusitaniae
+Candida_metapsilosis,Candida metapsilosis,Candida metapsilosis,,Candida metapsilosis,C. parapsilosis complex,Candida metapsilosis,IN_PLAN,Candida metapsilosis
+Nakaseomyces_nivariensis,Nakaseomyces nivariensis,Candida nivariensis,Nakaseomyces nivariensis,Candida nivariensis or Nakaseomyces nivariensis,C. glabrata complex,Candida nivariensis (Nakaseomyces nivariensis),IN_DB,Nakaseomyces nivariensis
+Pichia_norvegensis,Pichia norvegensis,Candida norvegensis,Pichia norvegensis,Candida norvegensis or Pichia norvegensis,,Candida norvegensis (Pichia norvegensis),IN_DB,Pichia norvegensis
+Candida_orthopsilosis,Candida orthopsilosis,Candida orthopsilosis,,Candida orthopsilosis,C. parapsilosis complex,Candida orthopsilosis,IN_PLAN,Candida orthopsilosis
+Candida_parapsilosis,Candida parapsilosis,Candida parapsilosis,,Candida parapsilosis,,Candida parapsilosis,IN_DB,Candida parapsilosis
+Wickerhamomyces_anomalus,Wickerhamomyces anomalus,Candida pelliculosa,Hansenula anomala; Pichia anomala; Wickerhamomyces anomalus,Candida pelliculosa or Hansenula anomala,,Candida pelliculosa (Hansenula anomala; Wickerhamomyces anomalus),IN_DB,Wickerhamomyces anomalus
+Diutina_rugosa,Diutina rugosa,Candida rugosa,Diutina rugosa,Candida rugosa or Diutina rugosa,,Candida rugosa (Diutina rugosa),IN_DB,Diutina rugosa
+Candida_tropicalis,Candida tropicalis,Candida tropicalis,,Candida tropicalis,,Candida tropicalis,IN_DB,Candida tropicalis
+Cyberlindnera_jadinii,Cyberlindnera jadinii,Candida utilis,Torulopsis utilis; Pichia jadinii; Lindnera jadinii; Cyberlindnera jadinii,Candida utilis or Cyberlindnera jadinii,,Candida utilis (Cyberlindnera jadinii),IN_DB,Cyberlindnera jadinii
+,Amesia atrobrunnea,Chaetomium atrobrunneum,Amesia atrobrunnea,Chaetomium atrobrunneum,,Chaetomium atrobrunneum,NOT_IN_DB_OR_PLAN,
+,Ovatospora brasiliensis,Chaetomium brasiliense,Ovatospora brasiliensis,Chaetomium brasiliense,,Chaetomium brasiliense,NOT_IN_DB_OR_PLAN,
+Chaetomium_globosum,Chaetomium globosum,Chaetomium globosum,,Chaetomium globosum,,Chaetomium globosum,IN_DB,Chaetomium globosum
+,Parachaetomium perlucidum,Chaetomium perlucidum,Parachaetomium perlucidum,Chaetomium perlucidum,,Chaetomium perlucidum,NOT_IN_DB_OR_PLAN,
+,Achaetomium strumarium,Chaetomium strumarium,Achaetomium strumarium,Chaetomium strumarium,,Chaetomium strumarium,NOT_IN_DB_OR_PLAN,
+,Chrysonilia sitophila,Chrysonilia sitophila,Monilia sitophila; Neurospora sitophila,Neurospora sitophila,,Neurospora sitophila (Chrysonilia sitophila),NOT_IN_DB_OR_PLAN,
+Chrysosporium_queenslandicum,Chrysosporium queenslandicum,Chrysosporium queenslandicum,Uncinocarpus queenslandicus; Brunneospora queenslandica,Brunneospora queenslandica,,Brunneospora queenslandica (Chrysosporium queenslandicum),IN_DB,Chrysosporium queenslandicum
+,Chrysosporium zonatum,Chrysosporium zonatum,Uncinocarpus orissae,Chrysosporium zonatum,,Chrysosporium zonatum,NOT_IN_DB_OR_PLAN,
+Cladophialophora_bantiana,Cladophialophora bantiana,Cladophialophora bantiana,Xylohypha bantiana; Cladosporium bantianum; Cladosporium trichoides,Cladophialophora bantiana,,Cladophialophora bantiana,IN_DB,Cladophialophora bantiana
+Cladophialophora_boppii,Cladophialophora boppii,Cladophialophora boppii,Taeniolella boppii,Cladophialophora boppii,,Cladophialophora boppii,IN_DB,Cladophialophora boppii
+Cladophialophora_carrionii,Cladophialophora carrionii,Cladophialophora carrionii,Cladosporium carrionii,Cladophialophora carrionii,,Cladophialophora carrionii,IN_DB,Cladophialophora carrionii
+Cladosporium_cladosporioides,Cladosporium cladosporioides,Cladosporium cladosporioides,,Cladosporium cladosporioides,,Cladosporium cladosporioides,IN_DB,Cladosporium cladosporioides
+Cladosporium_herbarum,Cladosporium herbarum,Cladosporium herbarum,,Cladosporium herbarum,,Cladosporium herbarum,IN_DB,Cladosporium herbarum
+Cladosporium_sphaerospermum,Cladosporium sphaerospermum,Cladosporium sphaerospermum,,Cladosporium sphaerospermum,,Cladosporium sphaerospermum,IN_DB,Cladosporium sphaerospermum
+Coccidioides_immitis,Coccidioides immitis,Coccidioides immitis,,Coccidioides immitis,,Coccidioides immitis,IN_DB,Coccidioides immitis
+Coccidioides_posadasii,Coccidioides posadasii,Coccidioides posadasii,,Coccidioides posadasii,,Coccidioides posadasii,IN_DB,Coccidioides posadasii
+Cokeromyces_recurvatus,Cokeromyces recurvatus,Cokeromyces recurvatus,,Cokeromyces recurvatus,,Cokeromyces recurvatus,IN_DB,Cokeromyces recurvatus
+Colletotrichum_coccodes,Colletotrichum coccodes,Colletotrichum coccodes,,Colletotrichum coccodes,,Colletotrichum coccodes,IN_DB,Colletotrichum coccodes
+Colletotrichum_gloeosporioides,Colletotrichum gloeosporioides,Colletotrichum gloeosporioides,,Colletotrichum gloeosporioides,,Colletotrichum gloeosporioides,IN_DB,Colletotrichum gloeosporioides
+Conidiobolus_coronatus,Conidiobolus coronatus,Conidiobolus coronatus,,Conidiobolus coronatus,,Conidiobolus coronatus,IN_DB,Conidiobolus coronatus
+Naganishia_adeliensis,Naganishia adeliensis,Cryptococcus adeliensis,Naganishia adeliensis,Naganishia adeliensis,,Naganishia adeliensis (Cryptococcus adeliensis),IN_DB,Naganishia adeliensis
+Naganishia_albida,Naganishia albida,Cryptococcus albidus,Cryptococcus diffluens; Cryptococcus genitalis; Naganishia albida,Naganishia albida,,Naganishia albida (Cryptococcus albidus),IN_DB,Naganishia albida
+Cryptococcus_gattii,Cryptococcus gattii,Cryptococcus gattii,,Cryptococcus gattii,,Cryptococcus gattii,IN_DB,Cryptococcus gattii
+Papiliotrema_laurentii,Papiliotrema laurentii,Cryptococcus laurentii,Torula laurentii; Papiliotrema laurentii,Papiliotrema laurentii,,Papiliotrema laurentii (Cryptococcus laurentii),IN_DB,Papiliotrema laurentii
+Naganishia_liquefaciens,Naganishia liquefaciens,Cryptococcus liquefaciens,Torulopsis liquefaciens; Naganishia liquefaciens,Naganishia liquefaciens,,Naganishia liquefaciens (Cryptococcus liquefaciens),IN_DB,Naganishia liquefaciens
+Cryptococcus_neoformans,Cryptococcus neoformans,Cryptococcus neoformans,,Cryptococcus neoformans,,Cryptococcus neoformans,IN_DB,Cryptococcus neoformans
+Filobasidium_uniguttulatum,Cryptococcus neoformans var. uniguttulatus,Cryptococcus uniguttulatus,Filobasidium uniguttulatum,Filobasidium uniguttulatum,,Filobasidium uniguttulatum (Cryptococcus uniguttulatus),IN_DB,Cryptococcus neoformans var. uniguttulatus
+Cunninghamella_bertholletiae,Cunninghamella bertholletiae,Cunninghamella bertholletiae,,Cunninghamella bertholletiae,,Cunninghamella bertholletiae,IN_DB,Cunninghamella bertholletiae
+Curvularia_geniculata,Curvularia geniculata,Curvularia geniculata,Cochliobolus geniculatus,Curvularia geniculata,,Curvularia geniculata,IN_DB,Curvularia geniculata
+Curvularia_lunata,Curvularia lunata,Curvularia lunata,Cochliobolus lunatus,Curvularia lunata,,Curvularia lunata,IN_DB,Curvularia lunata
+,Curvularia pallescens,Curvularia pallescens,Cochliobolus pallescens,Curvularia pallescens,,Curvularia pallescens,NOT_IN_DB_OR_PLAN,
+Neocosmospora_cyanescens,Neocosmospora cyanescens,Cylindrocarpon cyanescens,Fusarium cyanescens; Neocosmospora cyanescens,Cylindrocarpon cyanescens,,Cylindrocarpon cyanescens (Neocosmospora cyanescens),IN_DB,Neocosmospora cyanescens
+,Ilyonectria destructans,Cylindrocarpon destructans,Ilyonectria destructans,Cylindrocarpon destructans,,Cylindrocarpon destructans,NOT_IN_DB_OR_PLAN,
+,Pyrenophora biseptata,Drechslera biseptata,Pyrenophora biseptata,Drechslera biseptata,,Drechslera biseptata,NOT_IN_DB_OR_PLAN,
+Emmonsia_crescens,Emmonsia crescens,Emmonsia crescens,Emmonsia parva var. crescens; Ajellomyces crescens; Emergomyces crescens,Emmonsia crescens,,Emmonsia crescens,IN_DB,Emmonsia crescens
+,Blastomyces parvus,Emmonsia parva,Chrysosporium parvum; Blastomyces parvus,Blastomyces parvus,,Blastomyces parvus (Emmonsia parva),NOT_IN_DB_OR_PLAN,
+Emergomyces_pasteurianus,Emergomyces pasteurianus,Emmonsia pasteuriana,Emergomyces pasteurianus,Emergomyces pasteurianus,,Emergomyces pasteurianus (Emmonsia pasteuriana),IN_DB,Emergomyces pasteurianus
+Parengyodontium_album,Parengyodontium album,Engyodontium album,Tritirachium album; Beauveria alba; Parengyodontium album,Parengyodontium album,,Parengyodontium album (Engyodontium album),IN_DB,Parengyodontium album
+Epicoccum_nigrum,Epicoccum nigrum,Epicoccum nigrum,Epicoccum purpurascens; Phoma epicoccina,Epicoccum nigrum,,Epicoccum nigrum,IN_DB,Epicoccum nigrum
+Epidermophyton_floccosum,Epidermophyton floccosum,Epidermophyton floccosum,Acrothecium floccosum; Trichothecium floccosum,Epidermophyton floccosum,,Epidermophyton floccosum,IN_DB,Epidermophyton floccosum
+Exophiala_dermatitidis,Exophiala dermatitidis,Exophiala dermatitidis,Wangiella dermatitidis,Exophiala dermatitidis,,Exophiala dermatitidis,IN_DB,Exophiala dermatitidis
+Exophiala_jeanselmei,Exophiala jeanselmei,Exophiala jeanselmei,,Exophiala jeanselmei,,Exophiala jeanselmei,IN_DB,Exophiala jeanselmei
+Exophiala_lecanii-corni,Exophiala lecanii-corni,Exophiala lecanii-corni,Exophiala jeanselmei var. lecanii-corni,Exophiala lecanii-corni,,Exophiala lecanii-corni,IN_DB,Exophiala lecanii-corni
+Exophiala_oligosperma,Exophiala oligosperma,Exophiala oligosperma,,Exophiala oligosperma,,Exophiala oligosperma,IN_DB,Exophiala oligosperma
+Exophiala_spinifera,Exophiala spinifera,Exophiala spinifera,Phialophora spinifera; Rhinocladiella spinifera,Exophiala spinifera,,Exophiala spinifera,IN_DB,Exophiala spinifera
+Exserohilum_rostratum,Exserohilum rostratum,Exserohilum rostratum,Helminthosporium rostratum; Exserohilum longirostratum; Exserohilum macginnisii,Exserohilum rostratum,,Exserohilum rostratum,IN_DB,Exserohilum rostratum
+Fonsecaea_monophora,Fonsecaea monophora,Fonsecaea monophora,,Fonsecaea monophora,,Fonsecaea monophora,IN_DB,Fonsecaea monophora
+Fonsecaea_pedrosoi,Fonsecaea pedrosoi,Fonsecaea pedrosoi,Fonsecaea compacta,Fonsecaea pedrosoi,,Fonsecaea pedrosoi,IN_DB,Fonsecaea pedrosoi
+Fusarium_chlamydosporum,Fusarium chlamydosporum,Fusarium chlamydosporum,,Fusarium chlamydosporum,,Fusarium chlamydosporum,IN_DB,Fusarium chlamydosporum
+Bisifusarium_dimerum,Bisifusarium dimerum,Fusarium dimerum,Bisifusarium dimerum,Fusarium dimerum,,Fusarium dimerum (Bisifusarium dimerum),IN_DB,Bisifusarium dimerum
+Neocosmospora_falciformis,Neocosmospora falciformis,Fusarium falciforme,Acremonium falciforme; Neocosmospora falciformis,Fusarium falciforme,F. solani complex,Fusarium falciforme (Neocosmospora falciformis),IN_DB,Neocosmospora falciformis
+Fusarium_incarnatum,Fusarium incarnatum,Fusarium incarnatum,Fusarium semitectum,Fusarium incarnatum,F. incarnatum-equiseti complex,Fusarium incarnatum,IN_DB,Fusarium incarnatum
+Neocosmospora_keratoplastica,Neocosmospora keratoplastica,Fusarium keratoplasticum,Neocosmospora keratoplastica,Fusarium keratoplasticum,F. solani complex,Fusarium keratoplasticum (Neocosmospora keratoplastica),IN_DB,Neocosmospora keratoplastica
+Neocosmospora_lichenicola,Neocosmospora lichenicola,Fusarium lichenicola,Cylindrocarpon lichenicola; Neocosmospora lichenicola,Fusarium lichenicola,F. solani complex,Fusarium lichenicola (Neocosmospora lichenicola),IN_DB,Neocosmospora lichenicola
+,Neocosmospora vasinfecta,Fusarium neocosmosporiellum,Neocosmospora vasinfecta,Fusarium neocosmosporiellum,F. solani complex,Fusarium neocosmosporiellum,NOT_IN_DB_OR_PLAN,
+Fusarium_oxysporum,Fusarium oxysporum,Fusarium oxysporum,,Fusarium oxysporum,,Fusarium oxysporum,IN_DB,Fusarium oxysporum
+Neocosmospora_petroliphila,Neocosmospora petroliphila,Fusarium petroliphilum,Neocosmospora petroliphila,Fusarium petroliphilum,F. solani complex,Fusarium petroliphilum (Neocosmospora petroliphila),IN_DB,Neocosmospora petroliphila
+Fusarium_proliferatum,Fusarium proliferatum,Fusarium proliferatum,,Fusarium proliferatum,F. fujikuroi complex,Fusarium proliferatum,IN_DB,Fusarium proliferatum
+Neocosmospora_solani,Neocosmospora solani,Fusarium solani,Neocosmospora solani,Fusarium solani,,Fusarium solani (Neocosmospora solani),IN_DB,Neocosmospora solani
+Fusarium_verticillioides,Fusarium verticillioides,Fusarium verticillioides,Fusarium moniliforme; Gibberella moniliformis,Fusarium verticillioides,F. fujikuroi complex,Fusarium verticillioides,IN_DB,Fusarium verticillioides
+,Pseudogymnoascus destructans,Geomyces destructans,Pseudogymnoascus destructans,Pseudogymnoascus destructans,,Pseudogymnoascus destructans (Geomyces destructans),NOT_IN_DB_OR_PLAN,
+Pseudogymnoascus_pannorum,Pseudogymnoascus pannorum,Geomyces pannorum,Chrysosporium pannorum; Pseudogymnoascus pannorum,Geomyces pannorum,,Geomyces pannorum (Pseudogymnoascus pannorum),IN_DB,Pseudogymnoascus pannorum
+Geotrichum_candidum,Geotrichum candidum,Geotrichum candidum,Galactomyces candidus; Dipodascus geotrichum,Geotrichum candidum,,Geotrichum candidum,IN_DB,Geotrichum candidum
+Magnusiomyces_capitatus,Magnusiomyces capitatus,Geotrichum capitatum,Dipodascus capitatus; Blastoschizomyces capitatus; Saprochaete capitata; Magnusiomyces capitatus,Magnusiomyces capitatus,,Magnusiomyces capitatus (Geotrichum capitatum),IN_DB,Magnusiomyces capitatus
+Magnusiomyces_clavatus,Magnusiomyces clavatus,Geotrichum clavatum,Saprochaete clavata; Magnusiomyces clavatus,Magnusiomyces clavatus,,Magnusiomyces clavatus (Geotrichum clavatum),IN_DB,Magnusiomyces clavatus
+Narasimhella_hyalinospora,Narasimhella hyalinospora,Gymnascella hyalinospora,Narasimhella hyalinospora; Gymnoascus hyalinosporus,Gymnascella hyalinospora,,Gymnascella hyalinospora (Narasimhella hyalinospora),IN_DB,Narasimhella hyalinospora
+Histoplasma_capsulatum,Histoplasma capsulatum,Histoplasma capsulatum,Ajellomyces capsulatus,Histoplasma capsulatum,,Histoplasma capsulatum,IN_DB,Histoplasma capsulatum
+Coprinopsis_cinerea,Hormographiella aspergillata,Hormographiella aspergillata,Coprinus cinereus; Coprinopsis cinerea,Coprinopsis cinerea,,Coprinopsis cinerea (Hormographiella aspergillata),IN_DB,Hormographiella aspergillata
+Coprinellus_domesticus,Hormographiella verticillata,Hormographiella verticillata,Coprinus domesticus; Coprinellus domesticus,Coprinellus domesticus,,Coprinellus domesticus (Hormographiella verticillata),IN_DB,Hormographiella verticillata
+,Hortaea werneckii,Hortaea werneckii,Exophiala werneckii; Phaeoannellomyces werneckii,Hortaea werneckii,,Hortaea werneckii,NOT_IN_DB_OR_PLAN,
+Lasiodiplodia_theobromae,Lasiodiplodia theobromae,Lasiodiplodia theobromae,Botryosphaeria rhodina,Lasiodiplodia theobromae,,Lasiodiplodia theobromae,IN_DB,Lasiodiplodia theobromae
+,Coniochaeta hoffmannii,Lecythophora hoffmannii,Coniochaeta hoffmannii,Lecythophora hoffmannii,,Lecythophora hoffmannii,NOT_IN_DB_OR_PLAN,
+,Coniochaeta mutabilis,Lecythophora mutabilis,Coniochaeta mutabilis,Lecythophora mutabilis,,Lecythophora mutabilis,NOT_IN_DB_OR_PLAN,
+Lichtheimia_corymbifera,Lichtheimia corymbifera,Lichtheimia corymbifera,Absidia corymbifera,Lichtheimia corymbifera,,Lichtheimia corymbifera,IN_DB,Lichtheimia corymbifera
+Lodderomyces_elongisporus,Lodderomyces elongisporus,Lodderomyces elongisporus,Saccharomyces elongisporus,Lodderomyces elongisporus,,Lodderomyces elongisporus,IN_DB,Lodderomyces elongisporus
+Lomentospora_prolificans,Lomentospora prolificans,Lomentospora prolificans,Scedosporium prolificans; Scedosporium inflatum,Lomentospora prolificans,,Lomentospora prolificans,IN_DB,Lomentospora prolificans
+Trematosphaeria_grisea,Trematosphaeria grisea,Madurella grisea,Trematosphaeria grisea,Trematosphaeria grisea,,Trematosphaeria grisea (Madurella grisea),IN_PLAN,Trematosphaeria grisea
+Madurella_mycetomatis,Madurella mycetomatis,Madurella mycetomatis,Madurella mycetomi,Madurella mycetomatis,,Madurella mycetomatis,IN_DB,Madurella mycetomatis
+Malassezia_furfur,Malassezia furfur,Malassezia furfur,,Malassezia furfur,,Malassezia furfur,IN_DB,Malassezia furfur
+Malassezia_globosa,Malassezia globosa,Malassezia globosa,,Malassezia globosa,,Malassezia globosa,IN_DB,Malassezia globosa
+Malassezia_restricta,Malassezia restricta,Malassezia restricta,,Malassezia restricta,,Malassezia restricta,IN_DB,Malassezia restricta
+Microascus_cirrosus,Microascus cirrosus,Microascus cirrosus,,Microascus cirrosus,,Microascus cirrosus,IN_DB,Microascus cirrosus
+,Microascus trigonosporus,Microascus trigonosporus,,Microascus trigonosporus,,Microascus trigonosporus,NOT_IN_DB_OR_PLAN,
+Microsporum_audouinii,Microsporum audouinii,Microsporum audouinii,,Microsporum audouinii,,Microsporum audouinii,IN_DB,Microsporum audouinii
+Microsporum_canis,Microsporum canis,Microsporum canis,,Microsporum canis,,Microsporum canis,IN_DB,Microsporum canis
+Microsporum_ferrugineum,Microsporum ferrugineum,Microsporum ferrugineum,,Microsporum ferrugineum,,Microsporum ferrugineum,IN_DB,Microsporum ferrugineum
+Nannizzia_gypsea,Nannizzia gypsea,Microsporum gypseum,Nannizzia gypsea,Nannizzia gypsea,,Nannizzia gypsea (Microsporum gypseum),IN_DB,Nannizzia gypsea
+Nannizzia_nana,Nannizzia nana,Microsporum nanum,Nannizzia nana,Nannizzia nana,,Nannizzia nana (Microsporum nanum),IN_PLAN,Nannizzia nana
+Nannizzia_persicolor,Nannizzia persicolor,Microsporum persicolor,Nannizzia persicolor,Nannizzia persicolor,,Nannizzia persicolor (Microsporum persicolor),IN_DB,Nannizzia persicolor
+Nannizzia_fulva,Nannizzia fulva,Microsporum fulvum,Nannizzia fulva,Nannizzia fulva,,Nannizzia fulva (Microsporum fulvum),IN_DB,Nannizzia fulva
+Mucor_circinelloides,Mucor circinelloides,Mucor circinelloides,,Mucor circinelloides,,Mucor circinelloides,IN_DB,Mucor circinelloides
+Mucor_indicus,Mucor indicus,Mucor indicus,,Mucor indicus,,Mucor indicus,IN_DB,Mucor indicus
+Mucor_racemosus,Mucor racemosus,Mucor racemosus,,Mucor racemosus,,Mucor racemosus,IN_DB,Mucor racemosus
+Nannizzia_incurvata,Nannizzia incurvata,Nannizzia incurvata,,Nannizzia incurvata,,Nannizzia incurvata,IN_PLAN,Nannizzia incurvata
+Purpureocillium_lilacinum,Purpureocillium lilacinum,Paecilomyces lilacinus,Purpureocillium lilacinum,Purpureocillium lilacinum,,Purpureocillium lilacinum (Paecilomyces lilacinus),IN_DB,Purpureocillium lilacinum
+Marquandomyces_marquandii,Marquandomyces marquandii,Paecilomyces marquandii,Marquandomyces marquandii,Marquandomyces marquandii,,Marquandomyces marquandii (Paecilomyces marquandii),IN_PLAN,Marquandomyces marquandii
+Paecilomyces_variotii,Paecilomyces variotii,Paecilomyces variotii,,Paecilomyces variotii,,Paecilomyces variotii,IN_DB,Paecilomyces variotii
+Talaromyces_marneffei,Talaromyces marneffei,Penicillium marneffei,Talaromyces marneffei,Talaromyces marneffei,,Talaromyces marneffei (Penicillium marneffei),IN_DB,Talaromyces marneffei
+Phialophora_verrucosa,Phialophora verrucosa,Phialophora verrucosa,,Phialophora verrucosa,,Phialophora verrucosa,IN_DB,Phialophora verrucosa
+Pneumocystis_jirovecii,Pneumocystis jirovecii,Pneumocystis jirovecii,Pneumocystis carinii; Pneumocystis jiroveci,Pneumocystis jirovecii,,Pneumocystis jirovecii,IN_DB,Pneumocystis jirovecii
+Rasamsonia_argillacea,Rasamsonia argillacea,Rasamsonia argillacea,Geosmithia argillacea,Rasamsonia argillacea,,Rasamsonia argillacea,IN_DB,Rasamsonia argillacea
+Rhizomucor_miehei,Rhizomucor miehei,Rhizomucor miehei,Mucor miehei,Rhizomucor miehei,,Rhizomucor miehei,IN_PLAN,Rhizomucor miehei
+Rhizomucor_pusillus,Rhizomucor pusillus,Rhizomucor pusillus,,Rhizomucor pusillus,,Rhizomucor pusillus,IN_DB,Rhizomucor pusillus
+Mucor_irregularis,Mucor irregularis,Rhizomucor variabilis,Mucor variabilis,Rhizomucor variabilis,,Rhizomucor variabilis (Mucor irregularis),IN_DB,Mucor irregularis
+Rhizopus_arrhizus,Rhizopus arrhizus,Rhizopus arrhizus,Rhizopus oryzae,Rhizopus arrhizus,,Rhizopus arrhizus,IN_DB,Rhizopus arrhizus
+Rhizopus_microsporus,Rhizopus microsporus,Rhizopus microsporus,,Rhizopus microsporus,,Rhizopus microsporus,IN_DB,Rhizopus microsporus
+Rhizopus_stolonifer,Rhizopus stolonifer,Rhizopus stolonifer,,Rhizopus stolonifer,,Rhizopus stolonifer,IN_DB,Rhizopus stolonifer
+Rhodotorula_mucilaginosa,Rhodotorula mucilaginosa,Rhodotorula mucilaginosa,Rhodotorula rubra,Rhodotorula mucilaginosa,,Rhodotorula mucilaginosa,IN_DB,Rhodotorula mucilaginosa
+Saksenaea_vasiformis,Saksenaea vasiformis,Saksenaea vasiformis,,Saksenaea vasiformis,,Saksenaea vasiformis,IN_DB,Saksenaea vasiformis
+Scedosporium_boydii,Scedosporium boydii,Scedosporium boydii,Pseudallescheria boydii,Scedosporium boydii,S. apiospermum complex,Scedosporium boydii,IN_DB,Scedosporium boydii
+Scopulariopsis_brevicaulis,Scopulariopsis brevicaulis,Scopulariopsis brevicaulis,,Scopulariopsis brevicaulis,,Scopulariopsis brevicaulis,IN_DB,Scopulariopsis brevicaulis
+Sporothrix_brasiliensis,Sporothrix brasiliensis,Sporothrix brasiliensis,,Sporothrix brasiliensis,,Sporothrix brasiliensis,IN_DB,Sporothrix brasiliensis
+Sporothrix_globosa,Sporothrix globosa,Sporothrix globosa,,Sporothrix globosa,,Sporothrix globosa,IN_DB,Sporothrix globosa
+,Sporothrix mexicana,Sporothrix mexicana,,Sporothrix mexicana,,Sporothrix mexicana,NOT_IN_DB_OR_PLAN,
+,Sporothrix pallida,Sporothrix pallida,,Sporothrix pallida,,Sporothrix pallida,NOT_IN_DB_OR_PLAN,
+Sporothrix_schenckii,Sporothrix schenckii,Sporothrix schenckii,Sporotrichum schenckii,Sporothrix schenckii,,Sporothrix schenckii,IN_DB,Sporothrix schenckii
+Trichophyton_concentricum,Trichophyton concentricum,Trichophyton concentricum,,Trichophyton concentricum,,Trichophyton concentricum,IN_DB,Trichophyton concentricum
+Trichophyton_erinacei,Trichophyton erinacei,Trichophyton erinacei,Trichophyton verrucosum var. erinacei,Trichophyton erinacei,,Trichophyton erinacei,IN_DB,Trichophyton erinacei
+Trichophyton_tonsurans,Trichophyton tonsurans,Trichophyton equinum,,Trichophyton equinum,,Trichophyton equinum (Trichophyton tonsurans),IN_DB,Trichophyton tonsurans
+Trichophyton_interdigitale,Trichophyton interdigitale,Trichophyton interdigitale,,Trichophyton interdigitale,T. mentagrophytes complex,Trichophyton interdigitale,IN_DB,Trichophyton interdigitale
+Trichophyton_mentagrophytes,Trichophyton mentagrophytes,Trichophyton mentagrophytes,,Trichophyton mentagrophytes,,Trichophyton mentagrophytes,IN_DB,Trichophyton mentagrophytes
+Trichophyton_rubrum,Trichophyton rubrum,Trichophyton rubrum,,Trichophyton rubrum,,Trichophyton rubrum,IN_DB,Trichophyton rubrum
+Trichophyton_schoenleinii,Trichophyton schoenleinii,Trichophyton schoenleinii,,Trichophyton schoenleinii,,Trichophyton schoenleinii,IN_DB,Trichophyton schoenleinii
+Trichophyton_soudanense,Trichophyton soudanense,Trichophyton soudanense,,Trichophyton soudanense,,Trichophyton soudanense,IN_DB,Trichophyton soudanense
+Trichophyton_tonsurans,Trichophyton tonsurans,Trichophyton tonsurans,,Trichophyton tonsurans,,Trichophyton tonsurans,IN_DB,Trichophyton tonsurans
+Trichophyton_verrucosum,Trichophyton verrucosum,Trichophyton verrucosum,,Trichophyton verrucosum,,Trichophyton verrucosum,IN_DB,Trichophyton verrucosum
+Trichophyton_violaceum,Trichophyton violaceum,Trichophyton violaceum,,Trichophyton violaceum,,Trichophyton violaceum,IN_DB,Trichophyton violaceum
+Trichosporon_asahii,Trichosporon asahii,Trichosporon asahii,,Trichosporon asahii,,Trichosporon asahii,IN_DB,Trichosporon asahii
+Trichosporon_inkin,Trichosporon inkin,Trichosporon inkin,,Trichosporon inkin,,Trichosporon inkin,IN_DB,Trichosporon inkin
+Apiotrichum_loubieri,Apiotrichum loubieri,Trichosporon loubieri,,Trichosporon loubieri,,Trichosporon loubieri (Apiotrichum loubieri),IN_DB,Apiotrichum loubieri
+Cutaneotrichosporon_mucoides,Cutaneotrichosporon mucoides,Trichosporon mucoides,Cutaneotrichosporon mucoides,Trichosporon mucoides,,Trichosporon mucoides (Cutaneotrichosporon mucoides),IN_DB,Cutaneotrichosporon mucoides
+Trichosporon_ovoides,Trichosporon ovoides,Trichosporon ovoides,,Trichosporon ovoides,,Trichosporon ovoides,IN_DB,Trichosporon ovoides
+Achaetomium_strumarium,Achaetomium strumarium,Chaetomium strumarium,Achaetomium strumarium,Chaetomium strumarium,,Chaetomium strumarium (Achaetomium strumarium),IN_DB,Achaetomium strumarium
+Acremonium_egyptiacum,Acremonium egyptiacum,Acremonium egyptiacum,Acremonium sclerotigenum,Acremonium egyptiacum,,Acremonium egyptiacum,IN_DB,Acremonium egyptiacum
+Acrophialophora_fusispora,Acrophialophora fusispora,Acrophialophora fusispora,Paecilomyces fusisporus,Acrophialophora fusispora,,Acrophialophora fusispora,IN_DB,Acrophialophora fusispora
+Acrophialophora_levis,Acrophialophora levis,Acrophialophora levis,,Acrophialophora levis,,Acrophialophora levis,IN_DB,Acrophialophora levis
+Actinomucor_elegans,Actinomucor elegans,Actinomucor elegans,Mucor elegans; Rhizopus elegans,Actinomucor elegans,,Actinomucor elegans,IN_DB,Actinomucor elegans
+Apiospora_arundinis,Apiospora arundinis,Arthrinium arundinis,Apiospora arundinis,Arthrinium arundinis,,Arthrinium arundinis (Apiospora arundinis),IN_DB,Apiospora arundinis
+Apophysomyces_trapeziformis,Apophysomyces trapeziformis,Apophysomyces trapeziformis,,Apophysomyces trapeziformis,,Apophysomyces trapeziformis,IN_DB,Apophysomyces trapeziformis
+Aspergillus_alabamensis,,Aspergillus terreus,,Aspergillus terreus,,Aspergillus alabamensis,IN_DB,Aspergillus alabamensis
+Aspergillus_citrinoterreus,,Aspergillus terreus,,Aspergillus terreus,,Aspergillus citrinoterreus,IN_DB,Aspergillus citrinoterreus
+Aspergillus_felis,,,,,,Aspergillus felis,IN_DB,Aspergillus felis
+Aspergillus_fischeri,Aspergillus fischeri,Aspergillus fischeri,Aspergillus fischerianus; Neosartorya fischeri,Aspergillus fischeri,A. fumigatus series (species complex),Aspergillus fischeri,IN_DB,Aspergillus fischeri
+Aspergillus_glaucus,Aspergillus glaucus,Aspergillus glaucus,Eurotium herbariorum,Aspergillus glaucus,,Aspergillus glaucus,IN_DB,Aspergillus glaucus
+Aspergillus_luchuensis,,Aspergillus niger,,Aspergillus niger,,Aspergillus luchuensis,IN_DB,Aspergillus luchuensis
+Aspergillus_restrictus,,,,,,Aspergillus restrictus,IN_DB,Aspergillus restrictus
+Aspergillus_thermomutatus,Aspergillus thermomutatus,Aspergillus thermomutatus,Aspergillus fischeri var. thermomutatus; Neosartorya pseudofischeri,Aspergillus thermomutatus,,Aspergillus thermomutatus,IN_DB,Aspergillus thermomutatus
+Aureobasidium_melanogenum,Aureobasidium melanogenum,Aureobasidium melanogenum,Aureobasidium pullulans var. melanogenum,Aureobasidium melanogenum,,Aureobasidium melanogenum,IN_DB,Aureobasidium melanogenum
+Blastomyces_gilchristii,Blastomyces gilchristii,Blastomyces gilchristii,,Blastomyces gilchristii,B. dermatitidis complex,Blastomyces gilchristii,IN_DB,Blastomyces gilchristii
+Blastomyces_parvus,Blastomyces parvus,Emmonsia parva,Chrysosporium parvum; Blastomyces parvus,Blastomyces parvus,,Blastomyces parvus (Emmonsia parva),IN_DB,Blastomyces parvus
+Blastomyces_percusus,,,,,,Blastomyces percusus,IN_DB,Blastomyces percusus
+Candida_boleticola,,,,,,Candida boleticola,IN_DB,Candida boleticola
+Candida_caryicola,,,,,,Candida caryicola,IN_DB,Candida caryicola
+Candida_chilensis,,,,,,Candida chilensis,IN_DB,Candida chilensis
+Candida_glaebosa,,,,,,Candida glaebosa,IN_DB,Candida glaebosa
+Candida_incommunis,,,,,,Candida incommunis,IN_DB,Candida incommunis
+Candida_insectalens,,,,,,Candida insectalens,IN_DB,Candida insectalens
+Candida_metapsilosis,Candida metapsilosis,Candida metapsilosis,,Candida metapsilosis,C. parapsilosis complex,Candida metapsilosis,IN_DB,Candida metapsilosis
+Candida_multigemmis,,,,,,Candida multigemmis,IN_DB,Candida multigemmis
+Candida_norvegica,,,,,,Candida norvegica,IN_DB,Candida norvegica
+Candida_orthopsilosis,Candida orthopsilosis,Candida orthopsilosis,,Candida orthopsilosis,C. parapsilosis complex,Candida orthopsilosis,IN_DB,Candida orthopsilosis
+Candida_palmioleophila,,,,,,Candida palmioleophila,IN_DB,Candida palmioleophila
+Candida_railenensis,,,,,,Candida railenensis,IN_DB,Candida railenensis
+Candida_silvatica,,,,,,Candida silvatica,IN_DB,Candida silvatica
+Candida_subhashii,,,,,,Candida subhashii,IN_DB,Candida subhashii
+Candida_zeylanoides,,,,,,Candida zeylanoides,IN_DB,Candida zeylanoides
+Candidozyma_vulturna,,,,,,Candidozyma vulturna,IN_DB,Candidozyma vulturna
+Chrysosporium_zonatum,Chrysosporium zonatum,Chrysosporium zonatum,Uncinocarpus orissae,Chrysosporium zonatum,,Chrysosporium zonatum,IN_DB,Chrysosporium zonatum
+Colletotrichum_fructicola,,Colletotrichum gloeosporioides,,Colletotrichum gloeosporioides,,Colletotrichum fructicola,IN_DB,Colletotrichum fructicola
+Colletotrichum_siamense,,Colletotrichum gloeosporioides,,Colletotrichum gloeosporioides,,Colletotrichum siamense,IN_DB,Colletotrichum siamense
+Coniochaeta_hoffmannii,Coniochaeta hoffmannii,Lecythophora hoffmannii,Coniochaeta hoffmannii,Lecythophora hoffmannii,,Lecythophora hoffmannii (Coniochaeta hoffmannii),IN_DB,Coniochaeta hoffmannii
+Coniochaeta_mutabilis,Coniochaeta mutabilis,Lecythophora mutabilis,Coniochaeta mutabilis,Lecythophora mutabilis,,Lecythophora mutabilis (Coniochaeta mutabilis),IN_DB,Coniochaeta mutabilis
+Cryptococcus_bacillisporus,,Cryptococcus gattii,,Cryptococcus gattii,,Cryptococcus bacillisporus,IN_DB,Cryptococcus bacillisporus
+Cryptococcus_decagattii,,Cryptococcus gattii,,Cryptococcus gattii,,Cryptococcus decagattii,IN_DB,Cryptococcus decagattii
+Cryptococcus_deuterogattii,,Cryptococcus gattii,,Cryptococcus gattii,,Cryptococcus deuterogattii,IN_DB,Cryptococcus deuterogattii
+Cryptococcus_tetragattii,,Cryptococcus gattii,,Cryptococcus gattii,,Cryptococcus tetragattii,IN_DB,Cryptococcus tetragattii
+Cunninghamella_elegans,,,,,,Cunninghamella elegans,IN_DB,Cunninghamella elegans
+Curvularia_pallescens,Curvularia pallescens,Curvularia pallescens,Cochliobolus pallescens,Curvularia pallescens,,Curvularia pallescens,IN_DB,Curvularia pallescens
+Cyberlindnera_fabianii,Cyberlindnera fabianii,Candida fabianii,Hansenula fabianii; Pichia fabianii; Lindnera fabianii; Cyberlindnera fabianii,Candida fabianii or Cyberlindnera fabianii,,Candida fabianii (Cyberlindnera fabianii),IN_DB,Cyberlindnera fabianii
+Debaryomyces_fabryi,,,,,,Debaryomyces fabryi,IN_DB,Debaryomyces fabryi
+Emergomyces_canadensis,,,,,,Emergomyces canadensis,IN_DB,Emergomyces canadensis
+Emergomyces_europaeus,,,,,,Emergomyces europaeus,IN_DB,Emergomyces europaeus
+Emergomyces_orientalis,,,,,,Emergomyces orientalis,IN_DB,Emergomyces orientalis
+Gaillardinia_entomophila,,,,,,Gaillardinia entomophila,IN_DB,Gaillardinia entomophila
+Hortaea_werneckii,Hortaea werneckii,Hortaea werneckii,Exophiala werneckii; Phaeoannellomyces werneckii,Hortaea werneckii,,Hortaea werneckii,IN_DB,Hortaea werneckii
+Ilyonectria_destructans,Ilyonectria destructans,Cylindrocarpon destructans,Ilyonectria destructans,Cylindrocarpon destructans,,Cylindrocarpon destructans (Ilyonectria destructans),IN_DB,Ilyonectria destructans
+Marquandomyces_marquandii,Marquandomyces marquandii,Paecilomyces marquandii,Marquandomyces marquandii,Marquandomyces marquandii,,Marquandomyces marquandii (Paecilomyces marquandii),IN_DB,Marquandomyces marquandii
+Microascus_trigonosporus,Microascus trigonosporus,Microascus trigonosporus,,Microascus trigonosporus,,Microascus trigonosporus,IN_DB,Microascus trigonosporus
+Mucor_velutinosus,,Mucor circinelloides,,Mucor circinelloides,,Mucor velutinosus,IN_DB,Mucor velutinosus
+Nannizzia_incurvata,Nannizzia incurvata,Nannizzia incurvata,,Nannizzia incurvata,,Nannizzia incurvata,IN_DB,Nannizzia incurvata
+Nannizzia_nana,Nannizzia nana,Microsporum nanum,Nannizzia nana,Nannizzia nana,,Nannizzia nana (Microsporum nanum),IN_DB,Nannizzia nana
+Neocosmospora_vasinfecta,Neocosmospora vasinfecta,Fusarium neocosmosporiellum,Neocosmospora vasinfecta,Fusarium neocosmosporiellum,F. solani complex,Fusarium neocosmosporiellum (Neocosmospora vasinfecta),IN_DB,Neocosmospora vasinfecta
+Neurospora_sitophila,Neurospora sitophila,Chrysonilia sitophila,Monilia sitophila; Neurospora sitophila,Neurospora sitophila,,Neurospora sitophila (Chrysonilia sitophila),IN_DB,Neurospora sitophila
+Nigrograna_mackinnonii,,,,,,Nigrograna mackinnonii,IN_DB,Nigrograna mackinnonii
+Ovatospora_brasiliensis,Ovatospora brasiliensis,Chaetomium brasiliense,Ovatospora brasiliensis,Chaetomium brasiliense,,Chaetomium brasiliense (Ovatospora brasiliensis),IN_DB,Ovatospora brasiliensis
+Paecilomyces_formosus,,Paecilomyces variotii,,Paecilomyces variotii,,Paecilomyces formosus,IN_DB,Paecilomyces formosus
+Papiliotrema_anemochoreia,,,,,,Papiliotrema anemochoreia,IN_DB,Papiliotrema anemochoreia
+Parachaetomium_perlucidum,Parachaetomium perlucidum,Chaetomium perlucidum,Parachaetomium perlucidum,Chaetomium perlucidum,,Chaetomium perlucidum (Parachaetomium perlucidum),IN_DB,Parachaetomium perlucidum
+Penicillium_digitatum,,,,,,Penicillium digitatum,IN_DB,Penicillium digitatum
+Phialophora_americana,,Phialophora verrucosa,,Phialophora verrucosa,,Phialophora americana,IN_DB,Phialophora americana
+Pleurostoma_richardsiae,,,,,,Pleurostoma richardsiae,IN_DB,Pleurostoma richardsiae
+Pyrenophora_biseptata,Pyrenophora biseptata,Drechslera biseptata,Pyrenophora biseptata,Drechslera biseptata,,Drechslera biseptata (Pyrenophora biseptata),IN_DB,Pyrenophora biseptata
+Rhizomucor_miehei,Rhizomucor miehei,Rhizomucor miehei,Mucor miehei,Rhizomucor miehei,,Rhizomucor miehei,IN_DB,Rhizomucor miehei
+Saksenaea_erythrospora,,Saksenaea vasiformis,,Saksenaea vasiformis,,Saksenaea erythrospora,IN_DB,Saksenaea erythrospora
+Saksenaea_oblongispora,,Saksenaea vasiformis,,Saksenaea vasiformis,,Saksenaea oblongispora,IN_DB,Saksenaea oblongispora
+Saksenaea_trapezispora,,Saksenaea vasiformis,,Saksenaea vasiformis,,Saksenaea trapezispora,IN_DB,Saksenaea trapezispora
+Scedosporium_angustum,,,,,,Scedosporium angustum,IN_DB,Scedosporium angustum
+Scedosporium_ellipsoideum,,,,,,Scedosporium ellipsoideum,IN_DB,Scedosporium ellipsoideum
+Scedosporium_fusoideum,,,,,,Scedosporium fusoideum,IN_DB,Scedosporium fusoideum
+Scheffersomyces_spartinae,,,,,,Scheffersomyces spartinae,IN_DB,Scheffersomyces spartinae
+Sporothrix_luriei,,Sporothrix schenckii,Sporotrichum schenckii,Sporothrix schenckii,,Sporothrix luriei,IN_DB,Sporothrix luriei
+Sporothrix_mexicana,Sporothrix mexicana,Sporothrix mexicana,,Sporothrix mexicana,,Sporothrix mexicana,IN_DB,Sporothrix mexicana
+Sporothrix_pallida,Sporothrix pallida,Sporothrix pallida,,Sporothrix pallida,,Sporothrix pallida,IN_DB,Sporothrix pallida
+Starmerella_sorbosivorans,,,,,,Starmerella sorbosivorans,IN_DB,Starmerella sorbosivorans
+Trematosphaeria_grisea,Trematosphaeria grisea,Madurella grisea,Trematosphaeria grisea,Trematosphaeria grisea,,Trematosphaeria grisea (Madurella grisea),IN_DB,Trematosphaeria grisea
+Trichoderma_atroviride,,,,,,Trichoderma atroviride,IN_DB,Trichoderma atroviride
+Trichomonascus_ciferrii,,,,,,Trichomonascus ciferrii,IN_DB,Trichomonascus ciferrii
+Trichophyton_europaeum,,,,,,Trichophyton europaeum,IN_DB,Trichophyton europaeum
+Trichophyton_japonicum,,,,,,Trichophyton japonicum,IN_DB,Trichophyton japonicum
+Trichophyton_quinckeanum,,,,,,Trichophyton quinckeanum,IN_DB,Trichophyton quinckeanum
+Verruconis_gallopava,,,,,,Verruconis gallopava,IN_DB,Verruconis gallopava

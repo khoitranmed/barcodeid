@@ -1,0 +1,48 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "barcodeid"
+description = "BarcodeID: fungal ITS barcode identification (k-mer retrieval + Gotoh K2P alignment + calibrated thresholds and tiered reporting)"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "Apache-2.0" }
+dynamic = ["version"]
+dependencies = [
+    "numpy>=1.24,<3.0",
+]
+
+[project.optional-dependencies]
+# Streamlit UI (app.py) is not part of the barcodeid core package -- CLI-only
+# installs (barcodeid identify/build-database/...) never need these.
+app = [
+    "streamlit==1.65.0",
+    "pandas>=2.0,<4.0",
+]
+# B0.2: src/requirements-dev.txt is the canonical source for dev/test pins
+# (it is what CI/local `pip install -r` actually uses); this extra mirrors
+# it by hand and must be kept identical to it pin-for-pin. Do not add or
+# change a pin here without updating requirements-dev.txt the same way.
+dev = [
+    "barcodeid[app]",
+    "pytest>=8.0,<10.0",
+]
+
+[project.scripts]
+barcodeid = "barcodeid.cli:main"
+
+[tool.setuptools]
+package-dir = { "" = "src" }
+packages = ["barcodeid"]
+
+# version is NOT resolved via [tool.setuptools.dynamic] attr: setuptools'
+# expand.read_attr() picks src/barcodeid.py (the legacy v1 monolith, which
+# imports numpy at module level) over src/barcodeid/__init__.py when both
+# share the "barcodeid" name -- confirmed against uv/setuptools during A4
+# acceptance testing (a clean-venv install failed on "No module named
+# numpy" while resolving the version attr, before any dependency was even
+# installed). Plain Python's own import (sys.path + `import barcodeid`)
+# resolves the package correctly; only setuptools' static attr expansion
+# gets it wrong. setup.py below reads the same constant by regex instead,
+# sidestepping the ambiguity while keeping __init__.py the single source.

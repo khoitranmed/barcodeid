@@ -1,0 +1,10 @@
+# conda environment for BarcodeID: Python 3.11, then the exact, hashed versions of src/requirements.lock
+#   conda env create -f environment.yml
+name: barcodeid
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - pip
+  - pip:
+      - -r src/requirements.lock

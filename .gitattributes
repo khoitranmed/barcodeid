@@ -1,0 +1,9 @@
+# LF in the repository for all text files; Windows checkouts get LF too, so the data hashes in
+# src/data/ref_manifest.json match on every platform.
+* text=auto eol=lf
+
+# Binary files (never normalised, never diffed as text)
+*.npz  binary
+*.gz   binary
+*.zip  binary
+*.png  binary

@@ -1,0 +1,46 @@
+{
+  "version": "2.0.0",
+  "best_k": 11,
+  "results": {
+    "7": {
+      "top1_accuracy": 0.9117,
+      "top10_recall": 0.9889,
+      "total_tested": 3068,
+      "n_empty_retrieval": 0,
+      "num_unique_kmers": 8186,
+      "elapsed_sec": 159.88
+    },
+    "8": {
+      "top1_accuracy": 0.9149,
+      "top10_recall": 0.9892,
+      "total_tested": 3068,
+      "n_empty_retrieval": 0,
+      "num_unique_kmers": 30125,
+      "elapsed_sec": 135.93
+    },
+    "9": {
+      "top1_accuracy": 0.9159,
+      "top10_recall": 0.9883,
+      "total_tested": 3068,
+      "n_empty_retrieval": 0,
+      "num_unique_kmers": 71697,
+      "elapsed_sec": 103.73
+    },
+    "10": {
+      "top1_accuracy": 0.9169,
+      "top10_recall": 0.9886,
+      "total_tested": 3068,
+      "n_empty_retrieval": 0,
+      "num_unique_kmers": 110561,
+      "elapsed_sec": 58.27
+    },
+    "11": {
+      "top1_accuracy": 0.9192,
+      "top10_recall": 0.9886,
+      "total_tested": 3068,
+      "n_empty_retrieval": 0,
+      "num_unique_kmers": 136316,
+      "elapsed_sec": 54.32
+    }
+  }
+}

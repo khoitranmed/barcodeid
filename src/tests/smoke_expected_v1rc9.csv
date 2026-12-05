@@ -1,0 +1,11 @@
+Sample,Primary_Level,Primary_ID
+NR_111348.1|Aspergillus_niger|ATCC_16888(T)[ITSx_trimmed],species,Aspergillus_niger
+FJ872016.1|Candida_parapsilosis|CBS_604(T)[ITSx_trimmed],species,Candida_parapsilosis
+NR_111355.1|Saccharomyces_kudriavzevii|ATCC_MYA-4449(T)[ITSx_trimmed],species,Saccharomyces_kudriavzevii
+NR_073254.1|Trichosporon_ovoides|CBS_7556(T)[ITSx_trimmed],species,Trichosporon_ovoides
+NR_103705.1|Trichophyton_benhamiae|CBS_623.66(T)[ITSx_trimmed],species,Trichophyton_benhamiae
+NR_144903.1|Trichophyton_concentricum|CBS_196.26(T)[ITSx_trimmed],species,Trichophyton_concentricum
+NR_103671.2|Talaromyces_marneffei|CBS_388.87(T)[ITSx_trimmed],species,Talaromyces_marneffei
+MH858696.1|Aspergillus_amstelodami|CBS_518.65,species_group,"Aspergillus (ITS group, n=4)"
+NR_111889.1|Fusarium_fujikuroi|CBS_221.76(T)[ITSx_trimmed],complex,Fusarium_fujikuroi_cpx
+NR_125332.1|Candida_albicans|WM_229(T)[ITSx_trimmed],species,Candida_albicans

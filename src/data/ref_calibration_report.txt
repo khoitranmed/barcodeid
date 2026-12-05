@@ -1,0 +1,320 @@
+════════════════════════════════════════════════════════════
+  THRESHOLD CALIBRATION REPORT
+════════════════════════════════════════════════════════════
+
+Date    : 2026-10-05 02:18:44
+Version : 2.3.0
+
+GENUS-LEVEL THRESHOLDS
+────────────────────────────────────────────────────────────
+Genus                 tau_intra  tau_inter  tau_out  n_intra  n_inter  separation
+Achaetomium              0.0000     0.0060    0.120       10        0         N/A
+Acremonium               0.0903     0.0933    0.120       50       90      0.2192
+Acrophialophora          0.0057     0.0121    0.120       20        9      0.0303
+Actinomucor              0.0111     0.0171    0.120        6        0         N/A
+Alternaria               0.0127     0.0222    0.120       32       54      0.0063
+Aphanoascus              0.0090     0.0340    0.120       20        9      0.0340
+Apiospora                0.0180     0.0240    0.120       10        0         N/A
+Apiotrichum              0.0158     0.0222    0.120       53      135      0.0208
+Apophysomyces            0.0310     0.0350    0.120       26       27      0.1876
+Arachnomyces             0.0197     0.0257    0.120       15        0         N/A
+Arthrinium               0.0078     0.0138    0.120        6        0         N/A
+Arthroderma              0.0201     0.0350    0.120       35      171      0.3310
+Arthrographis            0.0000     0.0060    0.120       10        0         N/A
+Arxiozyma                0.0131     0.0350    0.120       30       27      0.2060
+Aspergillus              0.0306     0.0350    0.120      678      200      0.0242
+Aureobasidium            0.0126     0.0234    0.120       20        9     -0.0085
+Basidiobolus             0.0204     0.0264    0.120       10        0         N/A
+Batrachochytrium         0.0547     0.0607    0.120        6        0         N/A
+Beauveria                0.0105     0.0350    0.120       20        9      0.0522
+Bipolaris                0.0061     0.0121    0.120       10        0         N/A
+Bisifusarium             0.0107     0.0183    0.120       40       54      0.0087
+Blastobotrys             0.0084     0.0135    0.120       54      171      0.5379
+Blastomyces              0.0062     0.0102    0.120       42       90      0.0392
+Botryotrichum            0.0126     0.0186    0.120       10        0         N/A
+Brunneomyces             0.0166     0.0226    0.120       10        0         N/A
+Caespitomonium           0.0000     0.0060    0.120        3        0         N/A
+Candida                  0.0402     0.0432    0.120      164      200      0.7848
+Candidozyma              0.0273     0.0350    0.120       52      135      0.0746
+Cephalotheca             0.0085     0.0145    0.120       15        0         N/A
+Chaetomium               0.0000     0.0060    0.120       10        0         N/A
+Chrysosporium            0.1677     0.1707    0.120       26       27      0.3998
+Citeromyces              0.0049     0.0109    0.120       10        0         N/A
+Cladophialophora         0.0454     0.0484    0.120       96      200      0.1462
+Cladosporium             0.0420     0.0450    0.120       56      135      0.0563
+Clavispora               0.0519     0.0549    0.120       16        9      0.2384
+Coccidioides             0.0244     0.0350    0.120       16        9      0.0188
+Cokeromyces              0.0000     0.0060    0.120        3        0         N/A
+Colletotrichum           0.0161     0.0261    0.120       66      189      0.0889
+Conidiobolus             0.0541     0.0601    0.120        6        0         N/A
+Coniochaeta              0.0956     0.0986    0.120       29       54      0.0292
+Coprinellus              0.0047     0.0107    0.120       10        0         N/A
+Coprinopsis              0.0018     0.0078    0.120       10        0         N/A
+Cryptococcus             0.0070     0.0119    0.120       69      200      0.0373
+Cunninghamella           0.0135     0.0350    0.120       20        9      0.3046
+Curvularia               0.0655     0.0685    0.120      141      200      0.0428
+Cutaneotrichosporon      0.0094     0.0176    0.120       63      189      0.0729
+Cyberlindnera            0.0206     0.0350    0.120       20        9      0.4701
+Cyphellophora            0.0490     0.0520    0.120       12        9      0.2178
+Cystobasidium            0.0435     0.0495    0.120       10        0         N/A
+Cystofilobasidium        0.0276     0.0336    0.120       10        0         N/A
+Danielozyma              0.0000     0.0350    0.120        1        2      0.1259
+Debaryomyces             0.0042     0.0075    0.120       36       54      0.0037
+Didymella                0.0044     0.0104    0.120       10        0         N/A
+Diutina                  0.0447     0.0477    0.120       26       66      0.2546
+Emergomyces              0.0127     0.0308    0.120       30       78      0.0614
+Emericellopsis           0.0300     0.0360    0.120       10        0         N/A
+Emmonsia                 0.0081     0.0141    0.120        6        0         N/A
+Engyodontium             0.0019     0.0221    0.120        9        9      0.0202
+Epicoccum                0.0156     0.0216    0.120       15        0         N/A
+Epidermophyton           0.0000     0.0060    0.120       10        0         N/A
+Exophiala                0.0888     0.0918    0.120      179      200      0.1371
+Exserohilum              0.0220     0.0280    0.120       10        0         N/A
+Falciformispora          0.0021     0.0350    0.120       20        9      0.1852
+Filobasidium             0.0075     0.0350    0.120       30       27      0.1483
+Fonsecaea                0.0349     0.0350    0.120       50       90      0.0741
+Fusarium                 0.0211     0.0345    0.120      145      200      0.0108
+Gaillardinia             0.0150     0.0210    0.120        0        0         N/A
+Gamszarea                0.0150     0.0210    0.120        0        0         N/A
+Geotrichum               0.0947     0.1007    0.120        6        0         N/A
+Groenewaldozyma          0.0087     0.0147    0.120       10        0         N/A
+Gymnoascus               0.0117     0.0177    0.120       10        0         N/A
+Hannaella                0.0000     0.0060    0.120       10        0         N/A
+Hanseniaspora            0.0015     0.0075    0.120       10        0         N/A
+Histoplasma              0.0455     0.0485    0.120       24        9      0.0243
+Hongkongmyces            0.0150     0.0210    0.120        0        0         N/A
+Hortaea                  0.0140     0.0200    0.120       10        0         N/A
+Hyphopichia              0.0085     0.0350    0.120       19       27      0.2728
+Hyphozyma                0.0120     0.0180    0.120        3        0         N/A
+Hypocrea                 0.0020     0.0080    0.120        6        0         N/A
+Ilyonectria              0.0223     0.0283    0.120       10        0         N/A
+Isabelozyma              0.0334     0.0350    0.120       16        9      0.0406
+Kluyveromyces            0.0032     0.0344    0.120       16        9      0.0348
+Knufia                   0.0056     0.0116    0.120       10        0         N/A
+Kodamaea                 0.0063     0.0123    0.120        6        0         N/A
+Kuraishia                0.0130     0.0190    0.120        6        0         N/A
+Kurtzmaniella            0.0540     0.0570    0.120       12        9      0.0864
+Lachancea                0.0000     0.0060    0.120       10        0         N/A
+Lasiodiplodia            0.0163     0.0277    0.120       20        9      0.0089
+Lecanicillium            0.0000     0.0060    0.120        3        0         N/A
+Leptodontidium           0.0190     0.0250    0.120       10        0         N/A
+Lichtheimia              0.0670     0.0700    0.120       45       54      0.4481
+Lindgomyces              0.0250     0.0350    0.120       13        9      0.1010
+Lodderomyces             0.0108     0.0168    0.120       10        0         N/A
+Lomentospora             0.0000     0.0060    0.120       10        0         N/A
+Lophiostoma              0.0000     0.0060    0.120        3        0         N/A
+Lophophyton              0.0038     0.0098    0.120       10        0         N/A
+Madurella                0.0080     0.0350    0.120       16        9      0.0691
+Magnusiomyces            0.0150     0.0350    0.120        0        1         N/A
+Malassezia               0.0469     0.0499    0.120      118      200      0.6613
+Malbranchea              0.0039     0.0350    0.120        9        9      0.2251
+Marquandomyces           0.0112     0.0172    0.120       10        0         N/A
+Maudiozyma               0.0350     0.0410    0.120       10        0         N/A
+Medicopsis               0.0087     0.0147    0.120       10        0         N/A
+Metarhizium              0.0050     0.0110    0.120       10        0         N/A
+Metschnikowia            0.0639     0.0669    0.120       26      154      0.2218
+Meyerozyma               0.0020     0.0050    0.120       26       27      0.0058
+Microascus               0.0237     0.0350    0.120       46       90      0.0176
+Microsporum              0.0141     0.0236    0.120       30       27      0.0172
+Millerozyma              0.0245     0.0350    0.120       13        9      0.1763
+Moesziomyces             0.0058     0.0118    0.120       10        0         N/A
+Mollisia                 0.0000     0.0060    0.120        6        0         N/A
+Monascus                 0.0039     0.0099    0.120       10        0         N/A
+Mucor                    0.0511     0.0541    0.120      126      200      0.0360
+Mycotypha                0.0000     0.0060    0.120       10        0         N/A
+Myrmecridium             0.0485     0.0545    0.120       15        0         N/A
+Naganishia               0.0289     0.0350    0.120       70      189      0.0131
+Nakaseomyces             0.0255     0.0350    0.120       25       54      0.5221
+Nakazawaea               0.0106     0.0166    0.120        6        0         N/A
+Nannizzia                0.0199     0.0324    0.120       69      200      0.0954
+Nannizziopsis            0.0252     0.0350    0.120       46      200      0.2445
+Narasimhella             0.0663     0.0723    0.120       10        0         N/A
+Neoarthropsis            0.0035     0.0095    0.120        6        0         N/A
+Neocosmospora            0.0427     0.0457    0.120      131      200      0.0413
+Neocucurbitaria          0.0022     0.0082    0.120       10        0         N/A
+Neoscytalidium           0.0067     0.0127    0.120       15        0         N/A
+Neurospora               0.0226     0.0286    0.120       10        0         N/A
+Nigrograna               0.0225     0.0285    0.120       10        0         N/A
+Nigrospora               0.0264     0.0324    0.120       15        0         N/A
+Ochroconis               0.0150     0.0210    0.120        0        0         N/A
+Oligophagozyma           0.0000     0.0060    0.120        3        0         N/A
+Ovatospora               0.0083     0.0143    0.120       10        0         N/A
+Paecilomyces             0.0390     0.0420    0.120       19       27      0.6482
+Papiliotrema             0.0281     0.0350    0.120       50      105      0.1814
+Parachaetomium           0.0042     0.0102    0.120       10        0         N/A
+Paracoccidioides         0.0315     0.0350    0.120       22       27      0.2852
+Paraconiothyrium         0.0101     0.0161    0.120       10        0         N/A
+Parengyodontium          0.0333     0.0393    0.120       10        0         N/A
+Penicillium              0.0462     0.0492    0.120      324      200      0.0125
+Phaeoacremonium          0.0400     0.0430    0.120       31       45      0.0438
+Phialemonium             0.0064     0.0124    0.120       10        0         N/A
+Phialophora              0.0328     0.0350    0.120       16        9      0.0348
+Pichia                   0.0337     0.0350    0.120      110      200      0.2969
+Plectosphaerella         0.0022     0.0082    0.120       10        0         N/A
+Pleurostoma              0.0126     0.0186    0.120       10        0         N/A
+Pneumocystis             0.0140     0.0200    0.120       10        0         N/A
+Podospora                0.0324     0.0384    0.120       10        0         N/A
+Priceomyces              0.0380     0.0410    0.120       25       54      0.0519
+Pseudogymnoascus         0.0167     0.0227    0.120       10        0         N/A
+Pseudomicrodochium       0.0019     0.0079    0.120        6        0         N/A
+Pseudopithomyces         0.0419     0.0449    0.120       30       27      0.1520
+Pseudozyma               0.0150     0.0210    0.120        6        0         N/A
+Purpureocillium          0.0000     0.0060    0.120       10        0         N/A
+Pyrenophora              0.0018     0.0078    0.120       10        0         N/A
+Quambalaria              0.0088     0.0148    0.120       10        0         N/A
+Rasamsonia               0.2086     0.2116    0.120       76      200      0.1623
+Rhinocladiella           0.0202     0.0350    0.120       33       66      0.1030
+Rhizomucor               0.0100     0.0350    0.120       20        9      0.3293
+Rhizopus                 0.0208     0.0350    0.120       50       90      0.4855
+Rhodotorula              0.0100     0.0161    0.120       40       54      0.1146
+Saccharomyces            0.0027     0.0203    0.120       16        9      0.0176
+Saccharomycopsis         0.0000     0.0060    0.120        6        0         N/A
+Saksenaea                0.1275     0.1305    0.120        8       23      0.0838
+Sampaiozyma              0.0059     0.0119    0.120        6        0         N/A
+Sarocladium              0.0334     0.0350    0.120       41       54      0.1275
+Saturnispora             0.0000     0.0060    0.120        3        0         N/A
+Scedosporium             0.0110     0.0172    0.120       81      200      0.0288
+Scheffersomyces          0.0000     0.0350    0.120       20        9      0.2701
+Schizophyllum            0.0168     0.0279    0.120       20        9     -0.0076
+Schwanniomyces           0.0533     0.0563    0.120       16        9      0.0669
+Scolecobasidium          0.0106     0.0166    0.120       10        0         N/A
+Scopulariopsis           0.0345     0.0350    0.120       26       27     -0.0307
+Scytalidium              0.0514     0.0574    0.120       15        0         N/A
+Simplicillium            0.0039     0.0099    0.120       10        0         N/A
+Solicoccozyma            0.0066     0.0187    0.120       20        9      0.0240
+Sordaria                 0.0078     0.0138    0.120       10        0         N/A
+Soucietia                0.0098     0.0158    0.120        1        0         N/A
+Sporobolomyces           0.0019     0.0079    0.120       10        0         N/A
+Sporopachydermia         0.0076     0.0136    0.120       10        0         N/A
+Sporothrix               0.0359     0.0389    0.120       53      171      0.0857
+Stachybotrys             0.0020     0.0080    0.120       10        0         N/A
+Starmera                 0.0167     0.0227    0.120       10        0         N/A
+Starmerella              0.0740     0.0770    0.120       13        9      0.4713
+Stilbum                  0.0065     0.0125    0.120       10        0         N/A
+Suhomyces                0.0182     0.0350    0.120        7       17      0.5006
+Sungouiella              0.0706     0.0736    0.120       16        9      0.2200
+Syncephalastrum          0.0281     0.0341    0.120       10        0         N/A
+Talaromyces              0.0458     0.0488    0.120      117      200      0.0298
+Thermothelomyces         0.0046     0.0106    0.120       10        0         N/A
+Thyridium                0.0228     0.0350    0.120       39       90      0.0702
+Torulaspora              0.0000     0.0060    0.120        6        0         N/A
+Trematosphaeria          0.0035     0.0350    0.120       11        6      0.5372
+Trichoderma              0.0251     0.0350    0.120      103      200      0.0869
+Trichomonascus           0.0000     0.0060    0.120        3        0         N/A
+Trichophyton             0.0155     0.0236    0.120      162      200      0.0374
+Trichosporon             0.0250     0.0350    0.120       70      189     -0.0183
+Ustilago                 0.0000     0.0060    0.120       10        0         N/A
+Vanrija                  0.0181     0.0241    0.120        6        0         N/A
+Veronaea                 0.0055     0.0115    0.120       10        0         N/A
+Verruciconidia           0.0155     0.0215    0.120       10        0         N/A
+Verruconis               0.0015     0.0075    0.120       10        0         N/A
+Vishniacozyma            0.0315     0.0350    0.120       20        9      0.0688
+Wallemia                 0.0632     0.0692    0.120       10        0         N/A
+Waltergamsia             0.0130     0.0190    0.120       10        0         N/A
+Wickerhamia              0.0090     0.0150    0.120       10        0         N/A
+Wickerhamiella           0.0000     0.0060    0.120       10        0         N/A
+Wickerhamomyces          0.0000     0.0350    0.120       20        9      0.0930
+Wilhelminamyces          0.0103     0.0163    0.120        6        0         N/A
+Xenoacremonium           0.0557     0.0617    0.120       10        0         N/A
+Yamadazyma               0.0223     0.0350    0.120       59      200      0.1762
+Yarrowia                 0.0131     0.0350    0.120        9        9      0.1141
+Zelopaecilomyces         0.0259     0.0319    0.120       10        0         N/A
+Zygoascus                0.0155     0.0274    0.120       20        9      0.0192
+Zygosaccharomyces        0.0147     0.0350    0.120       16        9      0.6306
+
+COMPLEX-LEVEL THRESHOLDS
+────────────────────────────────────────────────────────────
+Complex                              tau_complex  n_pairs       note
+Alternaria_alternata_cpx                  0.0222        9           
+Apiotrichum_domesticum_cpx                0.0222        9           
+Apophysomyces_elegans_cpx                 0.0350       27           
+Arxiozyma_telluris_cpx                    0.1399       27           
+Aspergillus_calidoustus_cpx               0.0350        9           
+Aspergillus_chevalieri_cpx                0.0350       27           
+Aspergillus_flavus_cpx                    0.0350       90           
+Aspergillus_fumigatus_cpx                 0.0350       54           
+Aspergillus_japonicus_cpx                 0.0350        9           
+Aspergillus_nidulans_cpx                  0.0350       27           
+Aspergillus_niger_cpx                     0.0350       54           
+Aspergillus_nomiae_cpx                    0.0350        9           
+Aspergillus_ochraceopetaliformis_cpx       0.0350       27           
+Aspergillus_ochraceus_cpx                 0.0350       27           
+Aspergillus_restrictus_cpx                0.0350        9           
+Aspergillus_ruber_cpx                     0.0350       21           
+Aspergillus_sclerotiorum_cpx              0.0350       27           
+Aspergillus_stellatus_cpx                 0.0466        9           
+Aspergillus_terreus_cpx                   0.0350       27           
+Aspergillus_versicolor_cpx                0.0350       27           
+Aspergillus_viridinutans_cpx              0.0350       90           
+Bisifusarium_dimerum_cpx                  0.0183       27           
+Blastobotrys_adeninivorans_cpx            0.0135        9           
+Blastomyces_dermatitidis_cpx              0.0102        9           
+Candida_parapsilosis_cpx                  0.0432       27           
+Candidozyma_haemuli_cpx                   0.0743       54           
+Cladosporium_cladosporioides_cpx          0.0450        9           
+Cladosporium_sphaerospermum_cpx           0.0450       27           
+Colletotrichum_gloeosporioides_cpx        0.0261       27           
+Cryptococcus_gattii_cpx                   0.0119       90           
+Cryptococcus_neoformans_cpx               0.0119        9           
+Curvularia_spicifera_cpx                  0.0685       27           
+Cutaneotrichosporon_cutaneum_cpx          0.0176       54           
+Debaryomyces_hansenii_cpx                 0.0075       27           
+Diutina_rugosa_cpx                        0.1109       36           
+Exophiala_dermatitidis_cpx                0.0918       27           
+Exophiala_spinifera_cpx                   0.0918       54           
+Fonsecaea_pedrosoi_cpx                    0.0350       27           
+Fusarium_fujikuroi_cpx                    0.0345      189           
+Fusarium_incarnatum_cpx                   0.0345        9           
+Lasiodiplodia_theobromae_cpx              0.0277        9           
+Meyerozyma_guilliermondii_cpx             0.0050       27           
+Microsporum_canis_cpx                     0.0236       27           
+Mucor_circinelloides_cpx                  0.0541      135           
+Nakaseomyces_glabratus_cpx                0.3494       27           
+Neocosmospora_solani_cpx                  0.0457      300           
+Paecilomyces_variotii_cpx                 0.0721        9           
+Penicillium_aurantiogriseum_cpx           0.0492        9           
+Penicillium_chrysogenum_cpx               0.0492        9           
+Penicillium_commune_cpx                   0.0492       54           
+Penicillium_glabrum_cpx                   0.0492       27           
+Phialophora_verrucosa_cpx                 0.0350        9           
+Pichia_cactophila_cpx                     0.0350        9           
+Rasamsonia_argillacea_cpx                 0.2116       54           
+Saccharomyces_sensu_stricto_cpx           0.0203        9           
+Saksenaea_vasiformis_cpx                  0.1305       23           
+Scedosporium_apiospermum_cpx              0.0172       90           
+Sporothrix_pallida_cpx                    0.0389        9           
+Sporothrix_schenckii_cpx                  0.0389       45           
+Talaromyces_pinophilus_cpx                0.0488      189           
+Trichoderma_asperellum_cpx                0.0350        9           
+Trichoderma_longibrachiatum_cpx           0.0350       54           
+Trichoderma_viride_cpx                    0.0350       54           
+Trichophyton_benhamiae_cpx                0.0236      189           
+Trichophyton_mentagrophytes_cpx           0.0236       27           
+Trichosporon_asahii_cpx                   0.0350      135           
+
+CONFIDENCE CALIBRATION (isotonic, leave-one-out)
+────────────────────────────────────────────────────────────
+LOO retriever k = 11  |  per-genus min samples = 50
+Level              n    ECE_cv  Brier_cv
+species         3330    0.0257    0.0792
+complex         2710    0.0171    0.0368
+genus           5735    0.0033    0.0204
+
+DEGENERATE CURVES (excluded from the abstain gate)
+  ! genus:Neocosmospora: insufficient class support (n_correct=65, n_incorrect=4, need >=5 of each)
+  ! species:Candida: insufficient class support (n_correct=95, n_incorrect=1, need >=5 of each)
+  ! species:Cladophialophora: insufficient class support (n_correct=49, n_incorrect=3, need >=5 of each)
+  ! species:Exophiala: insufficient class support (n_correct=98, n_incorrect=3, need >=5 of each)
+  ! species:Malassezia: insufficient class support (n_correct=64, n_incorrect=1, need >=5 of each)
+  ! species:Mucor: insufficient class support (n_correct=62, n_incorrect=2, need >=5 of each)
+  ! species:Neocosmospora: insufficient class support (n_correct=62, n_incorrect=3, need >=5 of each)
+  ! species:Pichia: single-class evidence (all correct, n=55)
+  A degenerate curve returns the same probability at every
+  distance. Note it also scores ECE=0 and Brier=0, which looks
+  like perfect calibration but means the opposite.
+
+Per-genus curves: complex:Apiotrichum, complex:Aspergillus, complex:Blastomyces, complex:Candidozyma, complex:Colletotrichum, complex:Curvularia, complex:Debaryomyces, complex:Exophiala, complex:Fonsecaea, complex:Fusarium, complex:Mucor, complex:Neocosmospora, complex:Penicillium, complex:Pichia, complex:Scedosporium, complex:Talaromyces, complex:Trichoderma, complex:Trichophyton, genus:Acremonium, genus:Apiotrichum, genus:Aspergillus, genus:Blastomyces, genus:Candida, genus:Cladophialophora, genus:Curvularia, genus:Cutaneotrichosporon, genus:Debaryomyces, genus:Exophiala, genus:Filobasidium, genus:Fonsecaea, genus:Fusarium, genus:Malassezia, genus:Mucor, genus:Naganishia, genus:Nannizzia, genus:Neocosmospora, genus:Penicillium, genus:Pichia, genus:Rasamsonia, genus:Schwanniomyces, genus:Suhomyces, genus:Sungouiella, genus:Talaromyces, genus:Trichoderma, genus:Trichophyton, species:Aspergillus, species:Candida, species:Cladophialophora, species:Curvularia, species:Exophiala, species:Fusarium, species:Malassezia, species:Mucor, species:Neocosmospora, species:Penicillium, species:Pichia, species:Talaromyces, species:Trichoderma, species:Trichophyton
+
+Note: ECE_cv is 5-fold cross-validated (lower = better calibrated; 0 = stated confidence matches observed accuracy).
+
+════════════════════════════════════════════════════════════

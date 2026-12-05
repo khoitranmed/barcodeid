@@ -1,0 +1,35 @@
+[theme]
+base = "light"
+primaryColor = "#1D4E89"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F6F7F8"
+textColor = "#1B1F24"
+font = "'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif"
+# System font stacks only; no fontFaces entry, so nothing is fetched from the network.
+codeFont = "ui-monospace, 'Cascadia Mono', Consolas, monospace"
+baseFontSize = 15
+baseRadius = "4px"
+linkColor = "#1D4E89"
+borderColor = "#D5D9DE"
+showWidgetBorder = true
+dataframeBorderColor = "#D5D9DE"
+dataframeHeaderBackgroundColor = "#F6F7F8"
+
+[browser]
+gatherUsageStats = false
+
+[client]
+# The browser sees the exception type and a generic message; tracebacks go to the console only.
+showErrorDetails = "type"
+
+[server]
+headless = true
+address = "127.0.0.1"   # local package; the container overrides it (Dockerfile CMD)
+port = 8501
+# Keep XSRF protection on. Do NOT add `enableCORS = false` alongside it:
+# Streamlit refuses that combination and silently forces enableCORS back to true,
+# so the setting would be a lie. Behind nginx/Caddy the defaults work — pass the
+# Host / X-Forwarded-* / Upgrade headers and CORS is fine.
+enableXsrfProtection = true
+# ITS FASTA files are small (KB–low MB). Cap uploads to keep memory bounded.
+maxUploadSize = 50

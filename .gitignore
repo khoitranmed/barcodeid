@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Runtime state written by the app and the CLI
+src/workspace/
+src/result/
+src/temp/
+src/dist/
+ALL_IDENTIFICATION_RESULTS.csv
+
+# OS / editor noise
+.DS_Store
+Thumbs.db

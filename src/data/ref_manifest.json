@@ -1,0 +1,39 @@
+{
+  "ref_fasta": {
+    "path": "ref.fasta",
+    "sha256": "32f5d10d56e23858375688be261f7aaa95f485e3d186f84bfaac070e836cce54",
+    "size": 1918697,
+    "mtime": 1791110275.4731514
+  },
+  "index": {
+    "path": "ref_k11_index.barcodeid.npz",
+    "sha256": "a36459ca59e18c42041a5201fee4cec5055ef1685a2deb8babd35777573216b7",
+    "size": 2077804,
+    "mtime": 1791206773.0624976
+  },
+  "reporting_map": {
+    "path": "ref_reporting_map.csv",
+    "sha256": "e723ee0678b6b6df8774edc786fc37c9a90db206ae3ed591a602cd21e5da63e9",
+    "size": 455458,
+    "mtime": 1796443253.2752333
+  },
+  "thresholds": {
+    "path": "ref_thresholds.json",
+    "sha256": "1458151eee8452356e39bc3cf9305da8c29905e7ca0450845069ec25ac0fbfd9",
+    "size": 1108510,
+    "mtime": 1791187414.2771688
+  },
+  "engine_version": "1.0",
+  "thresholds_quantile": {
+    "path": "ref_thresholds_quantile.json",
+    "sha256": "b1d92588858195393fdf94a685d51f54aeef3045bd7bc16990f73c965ccf106c",
+    "size": 915315,
+    "mtime": 1791141524.866202
+  },
+  "reporting_names": {
+    "path": "ref_reporting_names.csv",
+    "sha256": "11e9d7400e53485c1e0b403b73703eeb2612dc6f6e9b17f42b46e27d8505d6f3",
+    "size": 44962,
+    "mtime": 1791252141.5903203
+  }
+}

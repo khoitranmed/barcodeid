@@ -1,0 +1,8 @@
+accession,binomial,genus,complex,strain
+ALP001,Alphagenus_one,Alphagenus,,CBS_100.01 (T)
+ALP002,Alphagenus_one,Alphagenus,,CBS_100.02
+ALP003,Alphagenus_two,Alphagenus,,CBS_200.01 (T) [ITSx_trimmed]
+ALP004,Alphagenus_three,Alphagenus,,CBS_300.01
+BET001,Betagenus_one,Betagenus,,IFM_50001TYPE
+BET002,Betagenus_one,Betagenus,,IFM_50002
+BET003,Betagenus_two,Betagenus,,IFM_60001
